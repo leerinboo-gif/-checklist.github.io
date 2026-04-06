@@ -1,0 +1,1645 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IELTS Vocabulary Checklist — Cambridge</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=DM+Sans:wght@300;400;500&family=DM+Mono&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f7f5f0;
+    --surface: #ffffff;
+    --surface2: #f0ede6;
+    --border: #e0dbd0;
+    --text: #1a1714;
+    --muted: #7a7368;
+    --accent: #2d6a4f;
+    --accent-light: #e8f5ee;
+    --accent2: #1d4e89;
+    --accent2-light: #e8f0fc;
+    --tag-n: #8B6914;
+    --tag-n-bg: #fdf3dc;
+    --tag-adj: #6b3fa0;
+    --tag-adj-bg: #f3edfb;
+    --tag-v: #b5451b;
+    --tag-v-bg: #fdeee9;
+    --tag-ph: #1d6b6b;
+    --tag-ph-bg: #e6f5f5;
+    --radius: 10px;
+    --shadow: 0 2px 12px rgba(0,0,0,0.07);
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+  }
+
+  /* ── HEADER ── */
+  header {
+    background: var(--text);
+    color: #fff;
+    padding: 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.25);
+  }
+  .header-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 14px 24px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  .brand {
+    display: flex;
+    flex-direction: column;
+  }
+  .brand-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    color: #fff;
+    line-height: 1;
+  }
+  .brand-sub {
+    font-size: 11px;
+    color: rgba(255,255,255,0.5);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-top: 3px;
+  }
+  .header-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+  }
+  .search-wrap {
+    position: relative;
+    flex: 1;
+    max-width: 280px;
+    min-width: 160px;
+  }
+  .search-wrap svg {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 0.4;
+  }
+  #search {
+    width: 100%;
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 8px;
+    color: #fff;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    padding: 8px 12px 8px 32px;
+    outline: none;
+    transition: background 0.2s, border 0.2s;
+  }
+  #search::placeholder { color: rgba(255,255,255,0.4); }
+  #search:focus { background: rgba(255,255,255,0.15); border-color: rgba(255,255,255,0.4); }
+
+  .btn-reset {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    padding: 7px 14px;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.25);
+    background: transparent;
+    color: rgba(255,255,255,0.7);
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.2s;
+  }
+  .btn-reset:hover { background: rgba(255,255,255,0.1); color: #fff; }
+
+  /* ── PROGRESS BAR ── */
+  .progress-bar-wrap {
+    background: rgba(255,255,255,0.15);
+    height: 3px;
+    width: 100%;
+  }
+  .progress-bar-fill {
+    height: 100%;
+    background: #52b788;
+    transition: width 0.4s ease;
+  }
+
+  /* ── LAYOUT ── */
+  .layout {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 28px 24px;
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 24px;
+    align-items: start;
+  }
+
+  /* ── SIDEBAR ── */
+  .sidebar {
+    position: sticky;
+    top: 70px;
+  }
+  .stats-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px;
+    margin-bottom: 16px;
+    box-shadow: var(--shadow);
+  }
+  .stats-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 14px;
+    color: var(--muted);
+    margin-bottom: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+  .stat-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 8px;
+  }
+  .stat-label { font-size: 12px; color: var(--muted); }
+  .stat-val { font-size: 18px; font-weight: 500; color: var(--text); font-family: 'DM Mono', monospace; }
+  .stat-total { font-size: 12px; color: var(--muted); }
+  .mini-bar {
+    height: 6px;
+    background: var(--surface2);
+    border-radius: 3px;
+    margin-top: 4px;
+    overflow: hidden;
+  }
+  .mini-fill {
+    height: 100%;
+    background: var(--accent);
+    border-radius: 3px;
+    transition: width 0.4s ease;
+  }
+
+  .unit-nav {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+  }
+  .unit-nav-title {
+    padding: 12px 16px;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: var(--muted);
+    border-bottom: 1px solid var(--border);
+    background: var(--surface2);
+    font-weight: 500;
+  }
+  .unit-nav-list {
+    max-height: calc(100vh - 280px);
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: var(--border) transparent;
+  }
+  .unit-nav-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 16px;
+    cursor: pointer;
+    border-bottom: 1px solid var(--border);
+    transition: background 0.15s;
+    text-decoration: none;
+    color: var(--text);
+  }
+  .unit-nav-item:last-child { border-bottom: none; }
+  .unit-nav-item:hover { background: var(--surface2); }
+  .unit-nav-item.active { background: var(--accent-light); }
+  .unit-num {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    color: var(--muted);
+    width: 20px;
+    flex-shrink: 0;
+  }
+  .unit-name { font-size: 12px; flex: 1; line-height: 1.3; }
+  .unit-progress-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--border);
+    flex-shrink: 0;
+    transition: background 0.3s;
+  }
+  .unit-progress-dot.done { background: var(--accent); }
+  .unit-progress-dot.partial { background: #74c69d; }
+
+  /* ── MAIN CONTENT ── */
+  .main { min-width: 0; }
+
+  /* filters */
+  .filters-row {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+    align-items: center;
+  }
+  .filter-btn {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    padding: 6px 14px;
+    border-radius: 20px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--muted);
+    cursor: pointer;
+    transition: all 0.15s;
+    white-space: nowrap;
+  }
+  .filter-btn:hover { border-color: var(--accent); color: var(--accent); }
+  .filter-btn.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+  /* unit sections */
+  .unit-section {
+    margin-bottom: 32px;
+    scroll-margin-top: 80px;
+  }
+  .unit-header {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 14px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--text);
+  }
+  .unit-header-num {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    color: var(--muted);
+    background: var(--surface2);
+    padding: 2px 8px;
+    border-radius: 4px;
+  }
+  .unit-header-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 600;
+    flex: 1;
+  }
+  .unit-header-count {
+    font-size: 12px;
+    color: var(--muted);
+    font-family: 'DM Mono', monospace;
+  }
+
+  /* category label */
+  .category-label {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--muted);
+    margin: 14px 0 8px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .category-label::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+  }
+
+  /* word grid */
+  .word-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 8px;
+  }
+
+  /* word card */
+  .word-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 10px 12px;
+    cursor: pointer;
+    transition: all 0.15s;
+    position: relative;
+    overflow: hidden;
+  }
+  .word-card:hover { border-color: #aaa; box-shadow: 0 3px 10px rgba(0,0,0,0.09); transform: translateY(-1px); }
+  .word-card.checked {
+    background: var(--accent-light);
+    border-color: #52b788;
+  }
+  .word-card.checked .word-en { text-decoration: line-through; color: var(--muted); }
+  .word-card-top {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .checkbox {
+    width: 16px;
+    height: 16px;
+    border: 1.5px solid var(--border);
+    border-radius: 4px;
+    flex-shrink: 0;
+    margin-top: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.15s;
+    background: #fff;
+  }
+  .checked .checkbox { background: var(--accent); border-color: var(--accent); }
+  .checked .checkbox::after {
+    content: '';
+    display: block;
+    width: 8px;
+    height: 5px;
+    border-left: 1.5px solid #fff;
+    border-bottom: 1.5px solid #fff;
+    transform: rotate(-45deg) translate(1px, -1px);
+  }
+  .word-body { flex: 1; min-width: 0; }
+  .word-en { font-size: 14px; font-weight: 500; line-height: 1.2; word-break: break-word; }
+  .word-phonetic { font-family: 'DM Mono', monospace; font-size: 10px; color: var(--muted); margin-top: 2px; word-break: break-all; }
+  .word-type {
+    display: inline-block;
+    font-size: 9px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    padding: 1px 6px;
+    border-radius: 3px;
+    margin-top: 5px;
+    font-weight: 500;
+  }
+  .type-n { background: var(--tag-n-bg); color: var(--tag-n); }
+  .type-adj { background: var(--tag-adj-bg); color: var(--tag-adj); }
+  .type-v { background: var(--tag-v-bg); color: var(--tag-v); }
+  .type-ph { background: var(--tag-ph-bg); color: var(--tag-ph); }
+  .type-adv { background: #e8e8f5; color: #444488; }
+  .type-id { background: #f0e8e0; color: #885544; }
+
+  /* ── POPUP ── */
+  .popup-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(26,23,20,0.55);
+    z-index: 200;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    backdrop-filter: blur(3px);
+  }
+  .popup-overlay.open { display: flex; }
+  .popup {
+    background: var(--surface);
+    border-radius: 14px;
+    width: 100%;
+    max-width: 420px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.25);
+    overflow: hidden;
+    animation: popIn 0.2s ease;
+  }
+  @keyframes popIn {
+    from { opacity: 0; transform: scale(0.94) translateY(10px); }
+    to { opacity: 1; transform: scale(1) translateY(0); }
+  }
+  .popup-header {
+    background: var(--text);
+    color: #fff;
+    padding: 20px 24px 18px;
+  }
+  .popup-word {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    font-weight: 600;
+  }
+  .popup-phonetic {
+    font-family: 'DM Mono', monospace;
+    font-size: 13px;
+    color: rgba(255,255,255,0.55);
+    margin-top: 4px;
+  }
+  .popup-type-row {
+    margin-top: 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .popup-type-badge {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: 2px 9px;
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.3);
+    color: rgba(255,255,255,0.8);
+  }
+  .btn-speak {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    padding: 5px 12px;
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.3);
+    background: transparent;
+    color: rgba(255,255,255,0.8);
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .btn-speak:hover { background: rgba(255,255,255,0.12); color: #fff; }
+  .popup-body { padding: 22px 24px; }
+  .popup-section { margin-bottom: 18px; }
+  .popup-section-title {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--muted);
+    font-weight: 500;
+    margin-bottom: 6px;
+  }
+  .popup-cn { font-size: 20px; font-weight: 500; color: var(--text); }
+  .popup-def { font-size: 14px; color: var(--muted); line-height: 1.6; }
+  .popup-example {
+    font-size: 13px;
+    font-style: italic;
+    color: var(--muted);
+    line-height: 1.65;
+    padding: 10px 14px;
+    background: var(--surface2);
+    border-radius: 8px;
+    border-left: 3px solid var(--accent);
+  }
+  .popup-example em { color: var(--text); font-style: normal; font-weight: 500; }
+  .popup-footer {
+    display: flex;
+    gap: 10px;
+    padding: 16px 24px;
+    border-top: 1px solid var(--border);
+  }
+  .btn-close {
+    flex: 1;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: transparent;
+    color: var(--muted);
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .btn-close:hover { background: var(--surface2); }
+  .btn-mark {
+    flex: 1;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    background: var(--accent);
+    color: #fff;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.15s;
+  }
+  .btn-mark:hover { background: #256a40; }
+  .btn-mark.unmark { background: #888; }
+  .btn-mark.unmark:hover { background: #666; }
+
+  .empty-msg {
+    text-align: center;
+    padding: 60px 20px;
+    color: var(--muted);
+    font-size: 15px;
+  }
+
+  @media (max-width: 740px) {
+    .layout { grid-template-columns: 1fr; }
+    .sidebar { position: static; }
+    .unit-nav-list { max-height: 200px; }
+    .word-grid { grid-template-columns: repeat(auto-fill, minmax(155px, 1fr)); }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="brand">
+      <div class="brand-title">IELTS Vocabulary</div>
+      <div class="brand-sub">Cambridge · Units 1–20 · <span id="total-count">0</span> 词</div>
+    </div>
+    <div class="header-controls">
+      <div class="search-wrap">
+        <svg width="14" height="14" fill="none" stroke="white" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        <input type="text" id="search" placeholder="搜索单词…">
+      </div>
+      <button class="btn-reset" onclick="resetAll()">重置进度</button>
+    </div>
+  </div>
+  <div class="progress-bar-wrap">
+    <div class="progress-bar-fill" id="progress-bar"></div>
+  </div>
+</header>
+
+<div class="layout">
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="stats-card">
+      <h3>学习进度</h3>
+      <div class="stat-row">
+        <span class="stat-label">已掌握</span>
+        <span><span class="stat-val" id="done-count">0</span> <span class="stat-total">/ <span id="stat-total">0</span></span></span>
+      </div>
+      <div class="mini-bar"><div class="mini-fill" id="mini-fill"></div></div>
+      <div class="stat-row" style="margin-top:12px">
+        <span class="stat-label">完成率</span>
+        <span class="stat-val" id="pct-val">0%</span>
+      </div>
+    </div>
+    <nav class="unit-nav">
+      <div class="unit-nav-title">Unit 导航</div>
+      <div class="unit-nav-list" id="unit-nav-list"></div>
+    </nav>
+  </aside>
+
+  <!-- Main -->
+  <main class="main">
+    <div class="filters-row" id="filter-row">
+      <button class="filter-btn active" data-filter="all">全部</button>
+      <button class="filter-btn" data-filter="unchecked">未掌握</button>
+      <button class="filter-btn" data-filter="checked">已掌握</button>
+      <button class="filter-btn" data-filter="n">名词</button>
+      <button class="filter-btn" data-filter="adj">形容词</button>
+      <button class="filter-btn" data-filter="v">动词</button>
+      <button class="filter-btn" data-filter="ph">短语</button>
+    </div>
+    <div id="word-list-root"></div>
+  </main>
+</div>
+
+<!-- Popup -->
+<div class="popup-overlay" id="popup" onclick="handleOverlayClick(event)">
+  <div class="popup">
+    <div class="popup-header">
+      <div class="popup-word" id="pop-word"></div>
+      <div class="popup-phonetic" id="pop-phonetic"></div>
+      <div class="popup-type-row">
+        <span class="popup-type-badge" id="pop-type"></span>
+        <button class="btn-speak" onclick="speakWord()">🔊 发音</button>
+      </div>
+    </div>
+    <div class="popup-body">
+      <div class="popup-section">
+        <div class="popup-section-title">中文释义</div>
+        <div class="popup-cn" id="pop-cn"></div>
+      </div>
+      <div class="popup-section">
+        <div class="popup-section-title">英文定义</div>
+        <div class="popup-def" id="pop-def"></div>
+      </div>
+      <div class="popup-section">
+        <div class="popup-section-title">例句</div>
+        <div class="popup-example" id="pop-example"></div>
+      </div>
+    </div>
+    <div class="popup-footer">
+      <button class="btn-close" onclick="closePopup()">关闭</button>
+      <button class="btn-mark" id="btn-mark" onclick="toggleFromPopup()">标记为已掌握</button>
+    </div>
+  </div>
+</div>
+
+<script>
+// ──────────────────────────────────────────────
+// FULL WORD DATA — Cambridge Vocabulary for IELTS
+// Units 1–20, extracted from official Wordlist
+// ──────────────────────────────────────────────
+const UNITS = [
+  {
+    id: 1, title: "Growing Up",
+    words: [
+      // Nouns
+      {w:"adolescence",ph:"/ˌædəˈlesəns/",t:"n",cn:"青春期",def:"the period of life between childhood and adulthood",ex:"Adolescence can be a challenging but exciting time."},
+      {w:"adulthood",ph:"/ˈædʌlthʊd/",t:"n",cn:"成年",def:"the state or condition of being fully grown",ex:"She reached adulthood with a strong sense of identity."},
+      {w:"bond",ph:"/bɒnd/",t:"n",cn:"纽带，联系",def:"a close connection between people",ex:"There is a strong bond between twins."},
+      {w:"brotherhood",ph:"/ˈbrʌðəhʊd/",t:"n",cn:"兄弟情义",def:"a feeling of friendship and support between people",ex:"The soldiers shared a sense of brotherhood."},
+      {w:"character",ph:"/ˈkærəktə/",t:"n",cn:"性格，品格",def:"the mental and moral qualities of a person",ex:"Her character was shaped by her upbringing."},
+      {w:"childhood",ph:"/ˈtʃaɪldhʊd/",t:"n",cn:"童年",def:"the period of life when one is a child",ex:"He had a happy childhood in the countryside."},
+      {w:"conflict",ph:"/ˈkɒnflɪkt/",t:"n",cn:"冲突",def:"a serious disagreement or argument",ex:"Family conflict can affect children deeply."},
+      {w:"connection",ph:"/kəˈnekʃən/",t:"n",cn:"联系，关系",def:"a relationship in which people are linked",ex:"She felt a deep connection with her grandmother."},
+      {w:"fatherhood",ph:"/ˈfɑːðəhʊd/",t:"n",cn:"父亲身份",def:"the state of being a father",ex:"Fatherhood changed his priorities completely."},
+      {w:"friendship",ph:"/ˈfrendʃɪp/",t:"n",cn:"友谊",def:"the state of being friends; a friendly relationship",ex:"True friendship is built on trust and honesty."},
+      {w:"instinct",ph:"/ˈɪnstɪŋkt/",t:"n",cn:"本能",def:"a natural tendency to behave in a certain way",ex:"The maternal instinct to protect children is strong."},
+      {w:"interaction",ph:"/ˌɪntərˈækʃən/",t:"n",cn:"互动",def:"communication or direct involvement with someone",ex:"Social interaction is essential for development."},
+      {w:"motherhood",ph:"/ˈmʌðəhʊd/",t:"n",cn:"母亲身份",def:"the state of being a mother",ex:"Motherhood brought her unexpected joy."},
+      {w:"nature",ph:"/ˈneɪtʃə/",t:"n",cn:"本性，天性",def:"the innate character or qualities of a person",ex:"It is in her nature to be kind."},
+      {w:"parent",ph:"/ˈpeərənt/",t:"n",cn:"父母",def:"a father or mother",ex:"Good parents provide both guidance and freedom."},
+      {w:"relation",ph:"/rɪˈleɪʃən/",t:"n",cn:"关系",def:"the way in which two things are connected",ex:"The relation between environment and character is complex."},
+      {w:"relative",ph:"/ˈrelətɪv/",t:"n",cn:"亲戚",def:"a person connected by blood or marriage",ex:"They gathered relatives from across the country."},
+      {w:"resemblance",ph:"/rɪˈzembləns/",t:"n",cn:"相似，相像",def:"the state of looking or being like someone/something",ex:"There is a striking resemblance between the twins."},
+      {w:"rivalry",ph:"/ˈraɪvəlri/",t:"n",cn:"竞争，对抗",def:"competition between people for the same thing",ex:"Sibling rivalry can drive children to excel."},
+      {w:"sibling",ph:"/ˈsɪblɪŋ/",t:"n",cn:"兄弟姐妹",def:"a brother or sister",ex:"She has three siblings, all older than her."},
+      {w:"teenager",ph:"/ˈtiːnˌeɪdʒə/",t:"n",cn:"青少年",def:"a person aged between 13 and 19",ex:"Teenagers often struggle with identity issues."},
+      {w:"temperament",ph:"/ˈtempərəmənt/",t:"n",cn:"气质，性情",def:"a person's nature as it affects how they behave",ex:"She had a calm, even temperament."},
+      {w:"ties",ph:"/taɪz/",t:"n",cn:"纽带，联系",def:"strong connections between people",ex:"Family ties are important in most cultures."},
+      {w:"upbringing",ph:"/ˈʌpˌbrɪŋɪŋ/",t:"n",cn:"教养，成长环境",def:"the way a child is raised and educated",ex:"His upbringing instilled strong values."},
+      // Adjectives
+      {w:"close-knit",ph:"/ˌkləʊsˈnɪt/",t:"adj",cn:"关系紧密的",def:"(of a group) having strong relationships",ex:"She grew up in a close-knit community."},
+      {w:"maternal",ph:"/məˈtɜːnəl/",t:"adj",cn:"母亲的，母性的",def:"relating to a mother or motherhood",ex:"She had strong maternal feelings."},
+      {w:"parental",ph:"/pəˈrentəl/",t:"adj",cn:"父母的",def:"relating to a parent or parents",ex:"Parental guidance is crucial for young children."},
+      {w:"rewarding",ph:"/rɪˈwɔːdɪŋ/",t:"adj",cn:"有意义的，值得的",def:"making you feel satisfied and happy",ex:"Raising children is challenging but rewarding."},
+      {w:"stable",ph:"/ˈsteɪbəl/",t:"adj",cn:"稳定的",def:"not likely to change; firmly established",ex:"Children need a stable home environment."},
+      // Verbs
+      {w:"accommodate",ph:"/əˈkɒmədeɪt/",t:"v",cn:"适应；容纳",def:"to adapt to or fit in with a new situation",ex:"Children can accommodate to change quickly."},
+      {w:"adopt",ph:"/əˈdɒpt/",t:"v",cn:"收养；采取",def:"to take a child and raise it as your own",ex:"They decided to adopt a child from overseas."},
+      {w:"endure",ph:"/ɪnˈdjʊə/",t:"v",cn:"忍受；持久",def:"to suffer patiently; to last over a long period",ex:"Good friendships endure through difficult times."},
+      {w:"establish",ph:"/ɪˈstæblɪʃ/",t:"v",cn:"建立，确立",def:"to set up or create something on a firm basis",ex:"Parents help to establish good habits."},
+      {w:"inherit",ph:"/ɪnˈherɪt/",t:"v",cn:"继承",def:"to receive traits, qualities from parents",ex:"She inherited her mother's determination."},
+      {w:"interact",ph:"/ˌɪntərˈækt/",t:"v",cn:"互动",def:"to communicate or have a direct effect on each other",ex:"Children need to interact with their peers."},
+      {w:"nurture",ph:"/ˈnɜːtʃə/",t:"v",cn:"培养；养育",def:"to care for and help someone or something grow",ex:"Parents nurture their children's talents."},
+      {w:"relate",ph:"/rɪˈleɪt/",t:"v",cn:"有关联；理解",def:"to show or make a connection; to understand",ex:"It can be hard to relate to your parents as a teen."},
+    ]
+  },
+  {
+    id: 2, title: "Mental & Physical Development",
+    words: [
+      {w:"ability",ph:"/əˈbɪlɪti/",t:"n",cn:"能力",def:"the power or skill to do something",ex:"Children vary widely in their abilities."},
+      {w:"adolescent",ph:"/ˌædəˈlesənt/",t:"n",cn:"青少年",def:"a young person in the period between childhood and adulthood",ex:"Adolescents often seek independence from parents."},
+      {w:"behaviour",ph:"/bɪˈheɪvjə/",t:"n",cn:"行为，举止",def:"the way in which someone conducts themselves",ex:"Poor behaviour at school often reflects home problems."},
+      {w:"concept",ph:"/ˈkɒnsept/",t:"n",cn:"概念，观念",def:"an abstract idea or principle",ex:"Children begin to grasp abstract concepts in primary school."},
+      {w:"consequence",ph:"/ˈkɒnsɪkwəns/",t:"n",cn:"后果，结果",def:"a result or effect of an action",ex:"Children must learn the consequences of their actions."},
+      {w:"gesture",ph:"/ˈdʒestʃə/",t:"n",cn:"手势；姿态",def:"a movement of the hand or body to express an idea",ex:"She made a comforting gesture by patting his shoulder."},
+      {w:"growth",ph:"/ɡrəʊθ/",t:"n",cn:"成长，发育",def:"the process of growing physically or mentally",ex:"Rapid growth in adolescence can be confusing."},
+      {w:"imagination",ph:"/ɪˌmædʒɪˈneɪʃən/",t:"n",cn:"想象力",def:"the ability to form pictures or ideas in the mind",ex:"Young children have a vivid imagination."},
+      {w:"infancy",ph:"/ˈɪnfənsi/",t:"n",cn:"婴儿期",def:"the early stage of life; babyhood",ex:"Language acquisition begins in infancy."},
+      {w:"infant",ph:"/ˈɪnfənt/",t:"n",cn:"婴儿，幼儿",def:"a very young child or baby",ex:"Infants respond strongly to familiar voices."},
+      {w:"knowledge",ph:"/ˈnɒlɪdʒ/",t:"n",cn:"知识",def:"information and skills acquired through experience",ex:"Children build knowledge through play."},
+      {w:"maturity",ph:"/məˈtʃʊərɪti/",t:"n",cn:"成熟",def:"the state of being fully grown or developed",ex:"Emotional maturity often comes later than physical maturity."},
+      {w:"memory",ph:"/ˈmeməri/",t:"n",cn:"记忆力；记忆",def:"the ability to remember; a thing remembered",ex:"Early childhood memories can influence adult life."},
+      {w:"milestone",ph:"/ˈmaɪlstəʊn/",t:"n",cn:"里程碑；重要事件",def:"an important event in development",ex:"Walking is a key developmental milestone."},
+      {w:"mind",ph:"/maɪnd/",t:"n",cn:"思想，头脑",def:"the element that enables consciousness and thought",ex:"Exercise is good for both body and mind."},
+      {w:"peers",ph:"/pɪəz/",t:"n",cn:"同龄人，同伴",def:"people who are equal in status or age",ex:"Peer pressure can have a powerful effect on teens."},
+      {w:"phase",ph:"/feɪz/",t:"n",cn:"阶段，时期",def:"a distinct period or stage in a process",ex:"Every child goes through a rebellious phase."},
+      {w:"rate",ph:"/reɪt/",t:"n",cn:"速率；比率",def:"a measure of speed or frequency",ex:"Children develop at different rates."},
+      {w:"reminder",ph:"/rɪˈmaɪndə/",t:"n",cn:"提醒",def:"something that makes you remember or think about something",ex:"The photo was a reminder of happier times."},
+      {w:"skill",ph:"/skɪl/",t:"n",cn:"技能",def:"the ability to do something well",ex:"Reading is an essential skill for all students."},
+      {w:"stage",ph:"/steɪdʒ/",t:"n",cn:"阶段",def:"a point, period, or step in a process",ex:"Each stage of development has specific challenges."},
+      {w:"toddler",ph:"/ˈtɒdlə/",t:"n",cn:"幼儿（刚学走路）",def:"a young child who has just learnt to walk",ex:"Toddlers learn through touching and exploring."},
+      {w:"transition",ph:"/træn'zɪʃən/",t:"n",cn:"转变，过渡",def:"the process of changing from one state to another",ex:"The transition to secondary school can be stressful."},
+      {w:"abstract",ph:"/ˈæbstrækt/",t:"adj",cn:"抽象的",def:"existing as an idea rather than a physical thing",ex:"Young children struggle with abstract reasoning."},
+      {w:"cognitive",ph:"/ˈkɒɡnɪtɪv/",t:"adj",cn:"认知的",def:"relating to the process of acquiring knowledge",ex:"Cognitive development is rapid in early childhood."},
+      {w:"clumsy",ph:"/ˈklʌmzi/",t:"adj",cn:"笨拙的",def:"moving or doing things in an awkward way",ex:"Toddlers are naturally clumsy."},
+      {w:"fully-grown",ph:"/ˈfʊli ɡrəʊn/",t:"adj",cn:"完全发育的",def:"having reached full size or maturity",ex:"A fully-grown lion is a formidable creature."},
+      {w:"immature",ph:"/ˌɪməˈtʃʊə/",t:"adj",cn:"不成熟的",def:"not fully developed; childish in behaviour",ex:"His reaction was seen as immature."},
+      {w:"independent",ph:"/ˌɪndɪˈpendənt/",t:"adj",cn:"独立的",def:"free from outside control; self-sufficient",ex:"Children need to learn to be independent."},
+      {w:"patient",ph:"/ˈpeɪʃənt/",t:"adj",cn:"有耐心的",def:"able to wait calmly without becoming annoyed",ex:"Good teachers are always patient."},
+      {w:"rebellious",ph:"/rɪˈbelɪəs/",t:"adj",cn:"叛逆的",def:"showing a desire to resist authority",ex:"Teenagers are often rebellious."},
+      {w:"significant",ph:"/sɪɡˈnɪfɪkənt/",t:"adj",cn:"重要的；显著的",def:"sufficiently great or important to be noteworthy",ex:"There was a significant improvement in her performance."},
+      {w:"acquire",ph:"/əˈkwaɪə/",t:"v",cn:"获得，习得",def:"to learn or develop a skill or quality",ex:"Children acquire language naturally in early life."},
+      {w:"imitate",ph:"/ˈɪmɪteɪt/",t:"v",cn:"模仿",def:"to copy the behaviour or speech of someone",ex:"Babies imitate the sounds they hear."},
+      {w:"master",ph:"/ˈmɑːstə/",t:"v",cn:"掌握，精通",def:"to gain full knowledge or skill in something",ex:"It takes years to master a musical instrument."},
+      {w:"mature",ph:"/məˈtjʊə/",t:"v",cn:"成熟",def:"to develop fully or become more mature",ex:"Boys often mature later than girls."},
+      {w:"remind",ph:"/rɪˈmaɪnd/",t:"v",cn:"提醒；使想起",def:"to cause someone to remember something",ex:"The smell reminded her of her childhood."},
+      {w:"visualise",ph:"/ˈvɪʒuəlaɪz/",t:"v",cn:"形象化；想象",def:"to form a mental image of something",ex:"Athletes visualise success before competing."},
+    ]
+  },
+  {
+    id: 3, title: "Keeping Fit",
+    words: [
+      {w:"allergy",ph:"/ˈælərdʒi/",t:"n",cn:"过敏症",def:"a condition in which the body reacts to certain substances",ex:"She has a severe allergy to nuts."},
+      {w:"anxiety",ph:"/æŋˈzaɪəti/",t:"n",cn:"焦虑",def:"a feeling of worry, nervousness, or unease",ex:"Exercise can help reduce anxiety."},
+      {w:"appetite",ph:"/ˈæpɪtaɪt/",t:"n",cn:"食欲",def:"a natural desire to satisfy a bodily need, especially food",ex:"Stress can reduce your appetite."},
+      {w:"artery",ph:"/ˈɑːtəri/",t:"n",cn:"动脉",def:"a blood vessel that carries blood from the heart",ex:"Blocked arteries can lead to heart attacks."},
+      {w:"benefit",ph:"/ˈbenɪfɪt/",t:"n",cn:"益处，好处",def:"an advantage or profit gained from something",ex:"Regular exercise has many health benefits."},
+      {w:"cravings",ph:"/ˈkreɪvɪŋz/",t:"n",cn:"渴望；强烈欲望",def:"a powerful desire for something, especially food",ex:"Pregnancy often brings unusual cravings."},
+      {w:"depression",ph:"/dɪˈpreʃən/",t:"n",cn:"抑郁",def:"a mental condition of severe unhappiness and hopelessness",ex:"Exercise is an effective treatment for mild depression."},
+      {w:"diagnosis",ph:"/ˌdaɪəɡˈnəʊsɪs/",t:"n",cn:"诊断",def:"the identification of an illness by examining symptoms",ex:"Early diagnosis is crucial for cancer treatment."},
+      {w:"diet",ph:"/ˈdaɪət/",t:"n",cn:"饮食；节食",def:"the food and drink regularly consumed by a person",ex:"A balanced diet is key to good health."},
+      {w:"disease",ph:"/dɪˈziːz/",t:"n",cn:"疾病",def:"a disorder of structure or function in the body",ex:"Heart disease is the leading cause of death globally."},
+      {w:"disorder",ph:"/dɪˈsɔːdə/",t:"n",cn:"病症；障碍",def:"a disruption of normal physical or mental function",ex:"Eating disorders are common among teenagers."},
+      {w:"exercise",ph:"/ˈeksəsaɪz/",t:"n",cn:"锻炼，运动",def:"activity requiring physical effort to improve health",ex:"Doctors recommend 30 minutes of exercise daily."},
+      {w:"fast food",ph:"/ˈfɑːst fuːd/",t:"n",cn:"快餐",def:"food that is prepared and served quickly",ex:"Too much fast food leads to obesity."},
+      {w:"harm",ph:"/hɑːm/",t:"n",cn:"伤害，危害",def:"physical injury or damage",ex:"Smoking causes serious harm to health."},
+      {w:"heart attack",ph:"/ˈhɑːt ətæk/",t:"n",cn:"心脏病发作",def:"a sudden blockage of blood to the heart",ex:"A poor diet increases the risk of a heart attack."},
+      {w:"infection",ph:"/ɪnˈfekʃən/",t:"n",cn:"感染",def:"the process of infecting with a disease",ex:"Washing hands reduces the spread of infection."},
+      {w:"ingredients",ph:"/ɪnˈɡriːdiənts/",t:"n",cn:"成分；原料",def:"any of the things used to make a food or product",ex:"Check the ingredients before buying processed food."},
+      {w:"insomnia",ph:"/ɪnˈsɒmniə/",t:"n",cn:"失眠",def:"habitual sleeplessness; inability to sleep",ex:"Stress is a common cause of insomnia."},
+      {w:"intake",ph:"/ˈɪnteɪk/",t:"n",cn:"摄入量",def:"the amount of food or drink consumed",ex:"Reduce your daily intake of salt and sugar."},
+      {w:"junk food",ph:"/ˈdʒʌŋk fuːd/",t:"n",cn:"垃圾食品",def:"food that is unhealthy but convenient and tasty",ex:"Children should not eat too much junk food."},
+      {w:"muscle",ph:"/ˈmʌsəl/",t:"n",cn:"肌肉",def:"a tissue in the body that produces movement",ex:"Weight training builds muscle strength."},
+      {w:"nutrient",ph:"/ˈnjuːtriənt/",t:"n",cn:"营养素",def:"a substance that provides nourishment for growth",ex:"Vegetables are rich in essential nutrients."},
+      {w:"nutrition",ph:"/njuːˈtrɪʃən/",t:"n",cn:"营养",def:"the process of providing or obtaining food for health",ex:"Good nutrition is vital during pregnancy."},
+      {w:"obesity",ph:"/əʊˈbiːsɪti/",t:"n",cn:"肥胖症",def:"the condition of being very overweight",ex:"Obesity rates are rising worldwide."},
+      {w:"onset",ph:"/ˈɒnset/",t:"n",cn:"发作；开始",def:"the beginning of something, especially something unpleasant",ex:"The onset of the disease was sudden."},
+      {w:"portion",ph:"/ˈpɔːʃən/",t:"n",cn:"份量；部分",def:"an amount of food suitable for one person",ex:"Reduce portion sizes to control weight."},
+      {w:"risk",ph:"/rɪsk/",t:"n",cn:"风险",def:"the possibility of something bad happening",ex:"Smoking greatly increases the risk of cancer."},
+      {w:"stress",ph:"/stres/",t:"n",cn:"压力",def:"a state of mental or emotional strain",ex:"Chronic stress can damage physical health."},
+      {w:"stroke",ph:"/strəʊk/",t:"n",cn:"中风",def:"a sudden interruption of blood supply to the brain",ex:"High blood pressure is a leading cause of stroke."},
+      {w:"treatment",ph:"/ˈtriːtmənt/",t:"n",cn:"治疗",def:"medical care given to a patient for an illness",ex:"Early treatment leads to better outcomes."},
+      {w:"therapy",ph:"/ˈθerəpi/",t:"n",cn:"疗法，治疗",def:"treatment intended to heal or rehabilitate",ex:"Cognitive therapy helps treat depression."},
+      {w:"acute",ph:"/əˈkjuːt/",t:"adj",cn:"急性的；严重的",def:"(of a disease) severe and coming on quickly",ex:"He was taken to hospital with acute appendicitis."},
+      {w:"allergic",ph:"/əˈlɜːdʒɪk/",t:"adj",cn:"过敏的",def:"having an allergy to a specific substance",ex:"She is severely allergic to bee stings."},
+      {w:"chronic",ph:"/ˈkrɒnɪk/",t:"adj",cn:"慢性的；长期的",def:"persisting for a long time; constantly recurring",ex:"He suffers from chronic back pain."},
+      {w:"harmful",ph:"/ˈhɑːmfəl/",t:"adj",cn:"有害的",def:"causing or likely to cause harm",ex:"Ultra-processed food can be harmful to health."},
+      {w:"healthy",ph:"/ˈhelθi/",t:"adj",cn:"健康的",def:"in good health; promoting good health",ex:"A healthy lifestyle includes exercise and good sleep."},
+      {w:"infectious",ph:"/ɪnˈfekʃəs/",t:"adj",cn:"传染性的",def:"able to spread from one person to another",ex:"Flu is highly infectious."},
+      {w:"moderate",ph:"/ˈmɒdərɪt/",t:"adj",cn:"适度的",def:"not excessive or extreme; average in amount",ex:"Moderate exercise is better than none at all."},
+      {w:"obese",ph:"/əʊˈbiːs/",t:"adj",cn:"过度肥胖的",def:"grossly overweight; of abnormally high body weight",ex:"Obese individuals face serious health risks."},
+      {w:"overweight",ph:"/ˌəʊvəˈweɪt/",t:"adj",cn:"超重的",def:"above the normal or desirable weight",ex:"Many people in developed countries are overweight."},
+      {w:"persistent",ph:"/pəˈsɪstənt/",t:"adj",cn:"持续的；坚持的",def:"continuing firmly despite difficulty or opposition",ex:"She had a persistent cough for weeks."},
+      {w:"vital",ph:"/ˈvaɪtəl/",t:"adj",cn:"至关重要的",def:"absolutely necessary; essential",ex:"Sleep is vital for physical and mental recovery."},
+      {w:"avoid",ph:"/əˈvɔɪd/",t:"v",cn:"避免",def:"to keep away from; prevent from happening",ex:"Try to avoid eating late at night."},
+      {w:"counteract",ph:"/ˌkaʊntərˈækt/",t:"v",cn:"对抗；抵消",def:"to act against something to reduce its effect",ex:"Exercise can counteract the effects of stress."},
+      {w:"curb",ph:"/kɜːb/",t:"v",cn:"控制，遏制",def:"to control or limit something",ex:"The government wants to curb sugar consumption."},
+      {w:"cure",ph:"/kjʊə/",t:"v",cn:"治愈",def:"to relieve of symptoms of disease; to heal",ex:"Antibiotics can cure most bacterial infections."},
+      {w:"diminish",ph:"/dɪˈmɪnɪʃ/",t:"v",cn:"减少，降低",def:"to make or become less",ex:"Exercise can diminish the risk of heart disease."},
+      {w:"eliminate",ph:"/ɪˈlɪmɪneɪt/",t:"v",cn:"消除",def:"to completely remove or get rid of",ex:"We must eliminate unhealthy habits."},
+      {w:"maintain",ph:"/meɪnˈteɪn/",t:"v",cn:"维持，保持",def:"to keep something at the same level or standard",ex:"It is important to maintain a healthy weight."},
+      {w:"prevent",ph:"/prɪˈvent/",t:"v",cn:"预防",def:"to stop something from happening",ex:"Regular vaccination prevents many diseases."},
+      {w:"recommend",ph:"/ˌrekəˈmend/",t:"v",cn:"建议，推荐",def:"to advise someone to do something",ex:"Doctors recommend eating five portions of fruit a day."},
+      {w:"reduce",ph:"/rɪˈdjuːs/",t:"v",cn:"减少，降低",def:"to make smaller or less in size, amount, or degree",ex:"Cutting sugar can reduce the risk of diabetes."},
+      {w:"stimulate",ph:"/ˈstɪmjəleɪt/",t:"v",cn:"刺激；促进",def:"to encourage or arouse interest or activity",ex:"Exercise stimulates the release of endorphins."},
+      {w:"trigger",ph:"/ˈtrɪɡə/",t:"v",cn:"触发，引发",def:"to cause something to start",ex:"Stress can trigger headaches."},
+    ]
+  },
+  {
+    id: 4, title: "Lifestyles",
+    words: [
+      {w:"activity",ph:"/ækˈtɪvɪti/",t:"n",cn:"活动",def:"a thing done for a purpose or pleasure",ex:"Leisure activities reduce stress."},
+      {w:"aspect",ph:"/ˈæspekt/",t:"n",cn:"方面",def:"a particular part or feature of something",ex:"Diet is just one aspect of a healthy lifestyle."},
+      {w:"attitude",ph:"/ˈætɪtjuːd/",t:"n",cn:"态度",def:"a settled way of thinking or feeling",ex:"A positive attitude can transform your life."},
+      {w:"balance",ph:"/ˈbæləns/",t:"n",cn:"平衡",def:"a situation in which different elements are equal",ex:"A good work-life balance is essential."},
+      {w:"competition",ph:"/ˌkɒmpəˈtɪʃən/",t:"n",cn:"竞争；比赛",def:"the activity of competing against others",ex:"Healthy competition can motivate students."},
+      {w:"creativity",ph:"/ˌkriːeɪˈtɪvɪti/",t:"n",cn:"创造力",def:"the ability to produce original ideas",ex:"Daily routines can stifle creativity."},
+      {w:"desire",ph:"/dɪˈzaɪə/",t:"n",cn:"渴望；欲望",def:"a strong feeling of wanting something",ex:"She had a burning desire to succeed."},
+      {w:"disappointment",ph:"/ˌdɪsəˈpɔɪntmənt/",t:"n",cn:"失望",def:"sadness caused by failure to meet expectations",ex:"Failure can lead to disappointment."},
+      {w:"fulfilment",ph:"/fʊlˈfɪlmənt/",t:"n",cn:"成就感；满足",def:"a feeling of happiness from achieving goals",ex:"She found great fulfilment in her work."},
+      {w:"goal",ph:"/ɡəʊl/",t:"n",cn:"目标",def:"the object of a person's ambition or effort",ex:"Setting clear goals helps you stay motivated."},
+      {w:"hobby",ph:"/ˈhɒbi/",t:"n",cn:"爱好",def:"an activity done regularly for pleasure",ex:"Gardening is her favourite hobby."},
+      {w:"insight",ph:"/ˈɪnsaɪt/",t:"n",cn:"洞察力；见解",def:"the ability to understand the true nature of something",ex:"Travel gives you insight into other cultures."},
+      {w:"leisure",ph:"/ˈleʒə/",t:"n",cn:"闲暇，休闲",def:"time spent away from work or duties",ex:"People spend their leisure time very differently."},
+      {w:"lifestyle",ph:"/ˈlaɪfstaɪl/",t:"n",cn:"生活方式",def:"the way a person or group lives",ex:"A sedentary lifestyle contributes to obesity."},
+      {w:"opportunity",ph:"/ˌɒpəˈtjuːnɪti/",t:"n",cn:"机会",def:"a set of circumstances that makes something possible",ex:"Education opens up opportunities for everyone."},
+      {w:"outlook",ph:"/ˈaʊtlʊk/",t:"n",cn:"前景；人生观",def:"a person's point of view or general attitude",ex:"A positive outlook improves mental health."},
+      {w:"personality",ph:"/ˌpɜːsəˈnælɪti/",t:"n",cn:"个性，性格",def:"the combination of qualities that form a person's character",ex:"Everyone has a unique personality."},
+      {w:"pessimist",ph:"/ˈpesɪmɪst/",t:"n",cn:"悲观主义者",def:"a person who tends to see the worst aspect of things",ex:"Even a pessimist can learn to be more positive."},
+      {w:"priority",ph:"/praɪˈɒrɪti/",t:"n",cn:"优先事项",def:"a thing regarded as more important than others",ex:"Health should always be your top priority."},
+      {w:"pressure",ph:"/ˈpreʃə/",t:"n",cn:"压力",def:"continuous demands that cause distress",ex:"Work pressure can lead to burnout."},
+      {w:"sense",ph:"/sens/",t:"n",cn:"感觉；感官",def:"a feeling or awareness of something",ex:"She has a strong sense of purpose."},
+      {w:"active",ph:"/ˈæktɪv/",t:"adj",cn:"积极的；活跃的",def:"engaging in activity; energetic",ex:"Staying active is crucial for good health."},
+      {w:"bored",ph:"/bɔːd/",t:"adj",cn:"无聊的",def:"feeling weary and impatient because of lack of interest",ex:"He was bored with his daily routine."},
+      {w:"materialistic",ph:"/məˌtɪəriəˈlɪstɪk/",t:"adj",cn:"物质主义的",def:"excessively concerned with material possessions",ex:"Modern society is often criticised for being materialistic."},
+      {w:"recreational",ph:"/ˌrekriˈeɪʃənəl/",t:"adj",cn:"娱乐的，消遣的",def:"relating to leisure activities done for enjoyment",ex:"Recreational sports are good for community wellbeing."},
+      {w:"successful",ph:"/səkˈsesfəl/",t:"adj",cn:"成功的",def:"having achieved popularity, wealth, or desired goals",ex:"A successful career requires hard work."},
+      {w:"achieve",ph:"/əˈtʃiːv/",t:"v",cn:"实现，达到",def:"to successfully reach a desired goal",ex:"Hard work helps you achieve your goals."},
+      {w:"attract",ph:"/əˈtrækt/",t:"v",cn:"吸引",def:"to cause someone to have interest in something",ex:"New cities attract ambitious young people."},
+      {w:"enjoy",ph:"/ɪnˈdʒɔɪ/",t:"v",cn:"享受，喜爱",def:"to take pleasure in an activity or experience",ex:"She enjoys cooking Italian food."},
+      {w:"fulfil",ph:"/fʊlˈfɪl/",t:"v",cn:"实现，履行",def:"to carry out or achieve a goal or ambition",ex:"He finally fulfilled his dream of travelling the world."},
+      {w:"improve",ph:"/ɪmˈpruːv/",t:"v",cn:"改善，提高",def:"to make or become better",ex:"Regular reading improves vocabulary."},
+      {w:"motivate",ph:"/ˈməʊtɪveɪt/",t:"v",cn:"激励，促使",def:"to provide reason to do something",ex:"Good teachers motivate their students."},
+      {w:"participate",ph:"/pɑːˈtɪsɪpeɪt/",t:"v",cn:"参与，参加",def:"to take part in an activity",ex:"Everyone is encouraged to participate."},
+      {w:"regret",ph:"/rɪˈɡret/",t:"v",cn:"后悔，遗憾",def:"to feel sorry about something one has done or not done",ex:"She regretted not studying harder."},
+      {w:"satisfy",ph:"/ˈsætɪsfaɪ/",t:"v",cn:"满足，使满意",def:"to fulfil the desires or needs of someone",ex:"The job failed to satisfy her ambitions."},
+    ]
+  },
+  {
+    id: 5, title: "Student Life",
+    words: [
+      {w:"assignment",ph:"/əˈsaɪnmənt/",t:"n",cn:"作业，任务",def:"a task or piece of work given to someone",ex:"She stayed up all night to finish her assignment."},
+      {w:"college",ph:"/ˈkɒlɪdʒ/",t:"n",cn:"学院，大学",def:"an educational institution providing higher education",ex:"She won a scholarship to study at a top college."},
+      {w:"controversy",ph:"/ˈkɒntrəvɜːsi/",t:"n",cn:"争议，争论",def:"prolonged public disagreement or debate",ex:"The research sparked controversy among scientists."},
+      {w:"curriculum",ph:"/kəˈrɪkjʊləm/",t:"n",cn:"课程",def:"the subjects making up a course of study",ex:"The curriculum should include life skills."},
+      {w:"dissertation",ph:"/ˌdɪsəˈteɪʃən/",t:"n",cn:"学位论文",def:"a long essay on a specific subject, especially for a degree",ex:"She spent a year writing her dissertation."},
+      {w:"education",ph:"/ˌedʒʊˈkeɪʃən/",t:"n",cn:"教育",def:"the process of receiving or giving instruction",ex:"Quality education is a fundamental right."},
+      {w:"findings",ph:"/ˈfaɪndɪŋz/",t:"n",cn:"发现，研究结果",def:"information discovered as a result of research",ex:"The findings were published in a leading journal."},
+      {w:"funding",ph:"/ˈfʌndɪŋ/",t:"n",cn:"资金，经费",def:"money provided for a specific purpose",ex:"Research depends on adequate funding."},
+      {w:"graduation",ph:"/ˌɡrædʒuˈeɪʃən/",t:"n",cn:"毕业",def:"the ceremony of receiving an academic degree",ex:"Her parents attended her graduation."},
+      {w:"grant",ph:"/ɡrɑːnt/",t:"n",cn:"助学金；拨款",def:"a sum of money given for a purpose",ex:"She received a government grant for her research."},
+      {w:"homework",ph:"/ˈhəʊmwɜːk/",t:"n",cn:"家庭作业",def:"work assigned to students to be done at home",ex:"Teachers should not give too much homework."},
+      {w:"learning disorder",ph:"/ˈlɜːnɪŋ dɪˌsɔːdə/",t:"n",cn:"学习障碍",def:"a condition affecting the ability to learn",ex:"Dyslexia is a common learning disorder."},
+      {w:"lecturer",ph:"/ˈlektʃərə/",t:"n",cn:"讲师",def:"a teacher at a university or college",ex:"The lecturer was an expert in her field."},
+      {w:"library",ph:"/ˈlaɪbrəri/",t:"n",cn:"图书馆",def:"a building containing books for borrowing or study",ex:"Students spend long hours in the library."},
+      {w:"research",ph:"/rɪˈsɜːtʃ/",t:"n",cn:"研究",def:"careful study to establish facts or principles",ex:"Scientific research is vital for progress."},
+      {w:"resources",ph:"/rɪˈzɔːsɪz/",t:"n",cn:"资源",def:"materials or assets available for use",ex:"Online resources have transformed education."},
+      {w:"scholarship",ph:"/ˈskɒləʃɪp/",t:"n",cn:"奖学金",def:"a grant to support education based on merit",ex:"She won a scholarship to study abroad."},
+      {w:"syllabus",ph:"/ˈsɪləbəs/",t:"n",cn:"教学大纲",def:"the subjects or topics in a course of study",ex:"The syllabus covers both theory and practice."},
+      {w:"thesis",ph:"/ˈθiːsɪs/",t:"n",cn:"论文，论点",def:"a long essay or research paper for a degree",ex:"He defended his thesis before a panel."},
+      {w:"tutor",ph:"/ˈtjuːtə/",t:"n",cn:"导师；辅导教师",def:"a teacher who works with individual students",ex:"She hired a private tutor for maths."},
+      {w:"academic",ph:"/ˌækəˈdemɪk/",t:"adj",cn:"学术的",def:"relating to education and scholarship",ex:"She had an excellent academic record."},
+      {w:"eligible",ph:"/ˈelɪdʒɪbəl/",t:"adj",cn:"有资格的",def:"satisfying the conditions to be chosen",ex:"Only full-time students are eligible for the grant."},
+      {w:"postgraduate",ph:"/ˌpəʊstˈɡrædʒuɪt/",t:"adj",cn:"研究生的",def:"relating to study done after a first degree",ex:"She started a postgraduate course in linguistics."},
+      {w:"relevant",ph:"/ˈreləvənt/",t:"adj",cn:"相关的，切题的",def:"closely connected or appropriate to the matter in hand",ex:"Include only relevant examples in your essay."},
+      {w:"studious",ph:"/ˈstjuːdiəs/",t:"adj",cn:"勤奋好学的",def:"spending a lot of time studying",ex:"She was a quiet, studious student."},
+      {w:"analyse",ph:"/ˈænəlaɪz/",t:"v",cn:"分析",def:"to examine in detail to understand or explain it",ex:"Students must analyse the data carefully."},
+      {w:"conduct",ph:"/ˈkɒndʌkt/",t:"v",cn:"进行，实施",def:"to organise and carry out an activity",ex:"They conducted a survey among students."},
+      {w:"concentrate",ph:"/ˈkɒnsəntreɪt/",t:"v",cn:"集中注意力",def:"to focus all attention on something",ex:"It is difficult to concentrate in a noisy environment."},
+      {w:"graduate",ph:"/ˈɡrædʒuɪt/",t:"v",cn:"毕业",def:"to successfully complete a course of study",ex:"She graduated with a first-class degree."},
+      {w:"overcome",ph:"/ˌəʊvəˈkʌm/",t:"v",cn:"克服",def:"to succeed in dealing with a problem",ex:"He worked hard to overcome his learning difficulties."},
+      {w:"review",ph:"/rɪˈvjuː/",t:"v",cn:"复习；回顾",def:"to examine and assess something",ex:"Students should review their notes daily."},
+      {w:"struggle",ph:"/ˈstrʌɡəl/",t:"v",cn:"挣扎；努力奋斗",def:"to make great effort to do something",ex:"Many students struggle with essay writing."},
+    ]
+  },
+  {
+    id: 6, title: "Effective Communication",
+    words: [
+      {w:"accuracy",ph:"/ˈækjərəsi/",t:"n",cn:"准确性",def:"the quality of being correct and precise",ex:"Accuracy is essential in scientific writing."},
+      {w:"communication",ph:"/kəˌmjuːnɪˈkeɪʃən/",t:"n",cn:"交流，沟通",def:"the imparting or exchange of information",ex:"Effective communication is a key workplace skill."},
+      {w:"concept",ph:"/ˈkɒnsept/",t:"n",cn:"概念",def:"an abstract idea or general notion",ex:"The concept of democracy varies across cultures."},
+      {w:"dialect",ph:"/ˈdaɪəlekt/",t:"n",cn:"方言",def:"a particular form of a language spoken in a region",ex:"Regional dialects add richness to a language."},
+      {w:"fluency",ph:"/ˈfluːənsi/",t:"n",cn:"流利，流畅",def:"the ability to speak or write a language easily",ex:"Fluency takes years of practice to develop."},
+      {w:"hesitation",ph:"/ˌhezɪˈteɪʃən/",t:"n",cn:"犹豫，迟疑",def:"a pause before saying or doing something",ex:"He answered without hesitation."},
+      {w:"language",ph:"/ˈlæŋɡwɪdʒ/",t:"n",cn:"语言",def:"a system of communication used by a community",ex:"English is widely spoken as a global language."},
+      {w:"language barrier",ph:"/ˈlæŋɡwɪdʒ ˈbæriə/",t:"ph",cn:"语言障碍",def:"a difficulty in communicating due to language differences",ex:"The language barrier made negotiations difficult."},
+      {w:"linguistics",ph:"/lɪŋˈɡwɪstɪks/",t:"n",cn:"语言学",def:"the scientific study of language",ex:"She studied linguistics at university."},
+      {w:"mother tongue",ph:"/ˈmʌðə tʌŋ/",t:"ph",cn:"母语",def:"the language a person grows up speaking from birth",ex:"Her mother tongue is Mandarin."},
+      {w:"pronunciation",ph:"/prəˌnʌnsiˈeɪʃən/",t:"n",cn:"发音",def:"the way in which a word is spoken",ex:"Clear pronunciation is vital for communication."},
+      {w:"sign language",ph:"/saɪn ˈlæŋɡwɪdʒ/",t:"n",cn:"手语",def:"a system of communication using hand gestures",ex:"Sign language is used by the deaf community."},
+      {w:"vocabulary",ph:"/vəˈkæbjʊləri/",t:"n",cn:"词汇",def:"the body of words used in a language or subject",ex:"Reading widely expands your vocabulary."},
+      {w:"incoherent",ph:"/ˌɪnkəʊˈhɪərənt/",t:"adj",cn:"语无伦次的",def:"not expressing ideas clearly; lacking logic",ex:"He was so angry that he became incoherent."},
+      {w:"inherent",ph:"/ɪnˈhɪərənt/",t:"adj",cn:"固有的，内在的",def:"existing as a natural or basic characteristic",ex:"The ability to communicate is inherent in humans."},
+      {w:"sophisticated",ph:"/səˈfɪstɪkeɪtɪd/",t:"adj",cn:"复杂的；老练的",def:"having a refined understanding of complex issues",ex:"The language used in legal documents is highly sophisticated."},
+      {w:"spontaneous",ph:"/spɒnˈteɪniəs/",t:"adj",cn:"自发的，即兴的",def:"performed without planning; natural",ex:"Spontaneous conversations are the best for language learning."},
+      {w:"clarify",ph:"/ˈklærɪfaɪ/",t:"v",cn:"澄清，阐明",def:"to make a statement easier to understand",ex:"Could you clarify what you mean by that?"},
+      {w:"communicate",ph:"/kəˈmjuːnɪkeɪt/",t:"v",cn:"沟通，交流",def:"to share or exchange information",ex:"It is important to communicate clearly."},
+      {w:"comprehend",ph:"/ˌkɒmprɪˈhend/",t:"v",cn:"理解，领会",def:"to understand fully",ex:"Young children cannot always comprehend complex ideas."},
+      {w:"conclude",ph:"/kənˈkluːd/",t:"v",cn:"得出结论；结束",def:"to arrive at a judgement through reasoning",ex:"The report concludes that action is needed immediately."},
+      {w:"confirm",ph:"/kənˈfɜːm/",t:"v",cn:"确认，证实",def:"to state definitely that something is true",ex:"Please confirm your attendance by Friday."},
+      {w:"converse",ph:"/ˈkɒnvɜːs/",t:"v",cn:"交谈",def:"to engage in conversation",ex:"She conversed easily in three languages."},
+      {w:"define",ph:"/dɪˈfaɪn/",t:"v",cn:"定义；界定",def:"to state or describe the meaning of a word",ex:"It is hard to define exactly what good leadership means."},
+      {w:"demonstrate",ph:"/ˈdemənstreɪt/",t:"v",cn:"演示；证明",def:"to show clearly by giving proof or examples",ex:"She demonstrated her skills in front of the class."},
+      {w:"distinguish",ph:"/dɪˈstɪŋɡwɪʃ/",t:"v",cn:"区分，辨别",def:"to recognise or point out the difference between things",ex:"Can you distinguish between formal and informal English?"},
+      {w:"evolve",ph:"/ɪˈvɒlv/",t:"v",cn:"演变，进化",def:"to develop gradually over time",ex:"Languages evolve over generations."},
+      {w:"express",ph:"/ɪkˈspres/",t:"v",cn:"表达",def:"to convey thoughts or feelings by words or actions",ex:"He struggled to express his ideas clearly."},
+      {w:"indicate",ph:"/ˈɪndɪkeɪt/",t:"v",cn:"表明，指示",def:"to point out or make clear",ex:"Research indicates that sleep deprivation affects learning."},
+      {w:"pronounce",ph:"/prəˈnaʊns/",t:"v",cn:"发音",def:"to make the sound of a word in a particular way",ex:"Many students find it difficult to pronounce 'th'."},
+      {w:"signify",ph:"/ˈsɪɡnɪfaɪ/",t:"v",cn:"意味着；象征",def:"to be a sign or symbol of something",ex:"A red light signifies danger."},
+      {w:"suggest",ph:"/səˈdʒest/",t:"v",cn:"建议；暗示",def:"to put forward an idea for consideration",ex:"She suggested a different approach."},
+      {w:"translate",ph:"/trænsˈleɪt/",t:"v",cn:"翻译",def:"to express in another language",ex:"It can be difficult to translate humour."},
+    ]
+  },
+  {
+    id: 7, title: "On the Move",
+    words: [
+      {w:"accommodation",ph:"/əˌkɒməˈdeɪʃən/",t:"n",cn:"住宿",def:"a place where someone lives or stays",ex:"Finding affordable accommodation in the city is difficult."},
+      {w:"attraction",ph:"/əˈtrækʃən/",t:"n",cn:"景点；吸引力",def:"a place of interest that people visit",ex:"The museum is the city's most popular attraction."},
+      {w:"community",ph:"/kəˈmjuːnɪti/",t:"n",cn:"社区",def:"a group of people living in the same place",ex:"The local community organises events every summer."},
+      {w:"countryside",ph:"/ˈkʌntrisaɪd/",t:"n",cn:"乡村，农村",def:"land outside towns and cities",ex:"She loves walking in the countryside."},
+      {w:"destination",ph:"/ˌdestɪˈneɪʃən/",t:"n",cn:"目的地",def:"the place to which someone is travelling",ex:"Paris is one of the world's most visited destinations."},
+      {w:"eco-tourism",ph:"/ˈiːkəʊˌtʊərɪzəm/",t:"n",cn:"生态旅游",def:"tourism to natural areas that conserves the environment",ex:"Eco-tourism is increasingly popular among nature lovers."},
+      {w:"facilities",ph:"/fəˈsɪlɪtɪz/",t:"n",cn:"设施",def:"buildings, services, or equipment provided for a purpose",ex:"The hotel has excellent sports facilities."},
+      {w:"inhabitant",ph:"/ɪnˈhæbɪtənt/",t:"n",cn:"居民，居住者",def:"a person who lives permanently in a place",ex:"The island has fewer than 500 inhabitants."},
+      {w:"itinerary",ph:"/aɪˈtɪnərəri/",t:"n",cn:"行程单",def:"a planned route or journey",ex:"The travel agent prepared a detailed itinerary."},
+      {w:"journey",ph:"/ˈdʒɜːni/",t:"n",cn:"旅程",def:"an act of travelling from one place to another",ex:"The journey took over 12 hours by train."},
+      {w:"landscape",ph:"/ˈlænskeɪp/",t:"n",cn:"风景，景观",def:"all the visible features of an area of land",ex:"The Scottish landscape is breathtakingly beautiful."},
+      {w:"luggage",ph:"/ˈlʌɡɪdʒ/",t:"n",cn:"行李",def:"suitcases or other bags for a traveller's belongings",ex:"She packed her luggage the night before departure."},
+      {w:"tourism",ph:"/ˈtʊərɪzəm/",t:"n",cn:"旅游业",def:"the business of providing services for tourists",ex:"Tourism is the main source of income for the island."},
+      {w:"transport",ph:"/ˈtrænspɔːt/",t:"n",cn:"交通，运输",def:"a system for carrying people or goods",ex:"Public transport should be cheaper and more reliable."},
+      {w:"trend",ph:"/trend/",t:"n",cn:"趋势，倾向",def:"a general direction in which something is developing",ex:"There is a growing trend towards solo travel."},
+      {w:"trip",ph:"/trɪp/",t:"n",cn:"旅行",def:"a journey made for a particular purpose",ex:"We went on a school trip to the science museum."},
+      {w:"adventurous",ph:"/ədˈventʃərəs/",t:"adj",cn:"爱冒险的",def:"willing to take risks or try new things",ex:"Adventurous travellers explore off the beaten track."},
+      {w:"breathtaking",ph:"/ˈbreθˌteɪkɪŋ/",t:"adj",cn:"令人叹为观止的",def:"astonishing or awe-inspiring in quality or beauty",ex:"The view from the mountain was breathtaking."},
+      {w:"cosmopolitan",ph:"/ˌkɒzməˈpɒlɪtən/",t:"adj",cn:"国际化的",def:"familiar with or having experience of many countries",ex:"London is a truly cosmopolitan city."},
+      {w:"diverse",ph:"/daɪˈvɜːs/",t:"adj",cn:"多样的，各种各样的",def:"showing a great deal of variety",ex:"The city has a diverse range of restaurants."},
+      {w:"luxurious",ph:"/lʌɡˈʒʊəriəs/",t:"adj",cn:"奢华的",def:"extremely comfortable and expensive",ex:"They stayed in a luxurious five-star hotel."},
+      {w:"picturesque",ph:"/ˌpɪktʃəˈresk/",t:"adj",cn:"风景如画的",def:"visually attractive, especially in a quaint way",ex:"The picturesque village drew many photographers."},
+      {w:"remote",ph:"/rɪˈməʊt/",t:"adj",cn:"偏远的",def:"situated far from the main centres of population",ex:"The monastery is in a remote mountain region."},
+      {w:"scenic",ph:"/ˈsiːnɪk/",t:"adj",cn:"风景优美的",def:"providing or relating to impressive natural scenery",ex:"We took the scenic coastal road."},
+      {w:"stunning",ph:"/ˈstʌnɪŋ/",t:"adj",cn:"极漂亮的；令人惊讶的",def:"extremely impressive or attractive",ex:"The sunset over the ocean was absolutely stunning."},
+      {w:"unspoilt",ph:"/ʌnˈspɔɪlt/",t:"adj",cn:"未受破坏的",def:"(of a place) not damaged by development",ex:"The island is still largely unspoilt."},
+      {w:"urban",ph:"/ˈɜːbən/",t:"adj",cn:"城市的，都市的",def:"relating to a town or city",ex:"Urban areas tend to have higher living costs."},
+    ]
+  },
+  {
+    id: 8, title: "Through the Ages",
+    words: [
+      {w:"archaeologist",ph:"/ˌɑːkiˈɒlədʒɪst/",t:"n",cn:"考古学家",def:"a person who studies human history through excavations",ex:"Archaeologists discovered ancient tools at the site."},
+      {w:"century",ph:"/ˈsentʃəri/",t:"n",cn:"世纪",def:"a period of one hundred years",ex:"The 21st century has seen rapid technological change."},
+      {w:"decade",ph:"/ˈdekeɪd/",t:"n",cn:"十年",def:"a period of ten years",ex:"Life has changed dramatically over the past decade."},
+      {w:"era",ph:"/ˈɪərə/",t:"n",cn:"时代，纪元",def:"a long and distinct period of history",ex:"We live in the digital era."},
+      {w:"evidence",ph:"/ˈevɪdəns/",t:"n",cn:"证据，证明",def:"available facts indicating whether something is true",ex:"There is strong evidence that climate is changing."},
+      {w:"excavation",ph:"/ˌekskəˈveɪʃən/",t:"n",cn:"挖掘，发掘",def:"the action of digging to find buried remains",ex:"The excavation revealed Roman-era artifacts."},
+      {w:"generation",ph:"/ˌdʒenəˈreɪʃən/",t:"n",cn:"一代人",def:"all the people born and living at about the same time",ex:"Each generation faces unique challenges."},
+      {w:"the Middle Ages",ph:"/ðə ˈmɪdəl eɪdʒɪz/",t:"ph",cn:"中世纪",def:"the period of European history from about 500 to 1500 AD",ex:"Castles were built throughout the Middle Ages."},
+      {w:"millennia",ph:"/mɪˈleniə/",t:"n",cn:"千年（复数）",def:"periods of a thousand years",ex:"Humans have farmed the land for millennia."},
+      {w:"period",ph:"/ˈpɪəriəd/",t:"n",cn:"时期，阶段",def:"a length or portion of time",ex:"The Renaissance was a period of great creativity."},
+      {w:"pioneer",ph:"/ˌpaɪəˈnɪə/",t:"n",cn:"先驱，开拓者",def:"a person who is the first to do or introduce something",ex:"Marie Curie was a pioneer in scientific research."},
+      {w:"timeline",ph:"/ˈtaɪmlaɪn/",t:"n",cn:"时间线",def:"a graphical representation of a period of time",ex:"The teacher drew a timeline of the key events."},
+      {w:"ancient",ph:"/ˈeɪnʃənt/",t:"adj",cn:"古代的，古老的",def:"belonging to the very distant past",ex:"The ancient Romans built an impressive road network."},
+      {w:"chronological",ph:"/ˌkrɒnəˈlɒdʒɪkəl/",t:"adj",cn:"按时间顺序的",def:"arranged in the order in which events occurred",ex:"The report listed events in chronological order."},
+      {w:"consecutive",ph:"/kənˈsekjʊtɪv/",t:"adj",cn:"连续的",def:"following in unbroken sequence",ex:"It rained for three consecutive days."},
+      {w:"historical",ph:"/hɪˈstɒrɪkəl/",t:"adj",cn:"历史的，有关历史的",def:"relating to history or past events",ex:"The castle is a site of great historical importance."},
+      {w:"nostalgic",ph:"/nɒˈstældʒɪk/",t:"adj",cn:"怀旧的",def:"feeling sentimental about the past",ex:"Old photographs can make you feel nostalgic."},
+      {w:"prehistoric",ph:"/ˌpriːhɪˈstɒrɪk/",t:"adj",cn:"史前的",def:"relating to the period before written records",ex:"Prehistoric cave paintings were found in France."},
+      {w:"erode",ph:"/ɪˈrəʊd/",t:"v",cn:"侵蚀；消减",def:"to gradually destroy or wear away",ex:"The riverbank has eroded significantly."},
+      {w:"predate",ph:"/ˌpriːˈdeɪt/",t:"v",cn:"早于，先于",def:"to exist or occur before something else",ex:"These tools predate the Bronze Age."},
+      {w:"span",ph:"/spæn/",t:"v",cn:"跨越（时间）",def:"to extend across a period of time",ex:"The project spanned over 20 years."},
+    ]
+  },
+  {
+    id: 9, title: "The Natural World",
+    words: [
+      {w:"agriculture",ph:"/ˈæɡrɪkʌltʃə/",t:"n",cn:"农业",def:"the science or practice of farming",ex:"Agriculture is the backbone of many developing economies."},
+      {w:"animal kingdom",ph:"/ˈænɪməl ˈkɪŋdəm/",t:"ph",cn:"动物界",def:"the category of living things consisting of all animals",ex:"The animal kingdom is incredibly diverse."},
+      {w:"burrow",ph:"/ˈbʌrəʊ/",t:"n",cn:"地洞，穴",def:"a hole or tunnel dug by a small animal",ex:"Rabbits live in burrows underground."},
+      {w:"climate",ph:"/ˈklaɪmɪt/",t:"n",cn:"气候",def:"the weather conditions prevailing in an area",ex:"Climate change threatens many ecosystems."},
+      {w:"crop",ph:"/krɒp/",t:"n",cn:"庄稼；收成",def:"a plant grown on a farm for food or other use",ex:"Wheat is one of the world's most important crops."},
+      {w:"decline",ph:"/dɪˈklaɪn/",t:"n",cn:"下降，衰退",def:"a gradual and continuous loss of strength or numbers",ex:"Many species face a dramatic decline in population."},
+      {w:"disaster",ph:"/dɪˈzɑːstə/",t:"n",cn:"灾难，祸害",def:"a sudden event causing great damage or suffering",ex:"The earthquake was a natural disaster."},
+      {w:"ecology",ph:"/iːˈkɒlədʒi/",t:"n",cn:"生态学",def:"the branch of biology dealing with relations between organisms",ex:"Ecology teaches us how interconnected life is."},
+      {w:"evolution",ph:"/ˌiːvəˈluːʃən/",t:"n",cn:"进化，演变",def:"the gradual development of organisms over generations",ex:"Darwin's theory of evolution changed science forever."},
+      {w:"extinction",ph:"/ɪkˈstɪŋkʃən/",t:"n",cn:"灭绝",def:"the state of no longer existing",ex:"Many species are threatened with extinction."},
+      {w:"fauna",ph:"/ˈfɔːnə/",t:"n",cn:"动物群",def:"the animals of a particular region or period",ex:"The island has unique native fauna."},
+      {w:"flora",ph:"/ˈflɔːrə/",t:"n",cn:"植物群",def:"the plants of a particular region or period",ex:"The rainforest is home to extraordinary flora."},
+      {w:"genetics",ph:"/dʒəˈnetɪks/",t:"n",cn:"遗传学",def:"the study of heredity and variation in organisms",ex:"Advances in genetics have transformed medicine."},
+      {w:"habitat",ph:"/ˈhæbɪtæt/",t:"n",cn:"栖息地",def:"the natural environment in which an organism lives",ex:"Deforestation destroys the habitat of many animals."},
+      {w:"insect",ph:"/ˈɪnsekt/",t:"n",cn:"昆虫",def:"a small animal with six legs and usually wings",ex:"Bees are the most important pollinating insects."},
+      {w:"pesticides",ph:"/ˈpestɪsaɪdz/",t:"n",cn:"农药，杀虫剂",def:"chemicals used to destroy organisms harmful to plants",ex:"Overuse of pesticides harms the environment."},
+      {w:"predator",ph:"/ˈpredətə/",t:"n",cn:"捕食者",def:"an animal that hunts and kills other animals for food",ex:"Wolves are apex predators."},
+      {w:"species",ph:"/ˈspiːʃiːz/",t:"n",cn:"物种",def:"a group of organisms that can interbreed",ex:"Thousands of species are endangered worldwide."},
+      {w:"vegetation",ph:"/ˌvedʒɪˈteɪʃən/",t:"n",cn:"植被",def:"plants of a region considered together",ex:"The valley is covered in dense vegetation."},
+      {w:"arid",ph:"/ˈærɪd/",t:"adj",cn:"干旱的，贫瘠的",def:"(of land) having little or no rain; very dry",ex:"The Sahara is the world's largest arid desert."},
+      {w:"catastrophic",ph:"/ˌkætəˈstrɒfɪk/",t:"adj",cn:"灾难性的",def:"involving or causing sudden great damage",ex:"The oil spill had catastrophic effects on marine life."},
+      {w:"domesticated",ph:"/dəˈmestɪkeɪtɪd/",t:"adj",cn:"驯养的",def:"(of an animal) tamed to live with or by humans",ex:"Dogs are the oldest domesticated animals."},
+      {w:"endangered",ph:"/ɪnˈdeɪndʒəd/",t:"adj",cn:"濒危的",def:"(of a species) seriously at risk of extinction",ex:"Tigers are listed as an endangered species."},
+      {w:"extinct",ph:"/ɪkˈstɪŋkt/",t:"adj",cn:"已灭绝的",def:"no longer existing or living",ex:"Dinosaurs have been extinct for 65 million years."},
+      {w:"vulnerable",ph:"/ˈvʌlnərəbəl/",t:"adj",cn:"易受伤害的；脆弱的",def:"exposed to being attacked or harmed",ex:"Baby animals are particularly vulnerable."},
+      {w:"adapt",ph:"/əˈdæpt/",t:"v",cn:"适应；改变",def:"to become adjusted to new conditions",ex:"Animals must adapt to survive changing environments."},
+      {w:"cultivate",ph:"/ˈkʌltɪveɪt/",t:"v",cn:"培育；耕作",def:"to prepare land for crops or to grow something",ex:"Local farmers cultivate rice in paddy fields."},
+      {w:"eradicate",ph:"/ɪˈrædɪkeɪt/",t:"v",cn:"根除，消灭",def:"to destroy completely; to put an end to",ex:"Smallpox was eradicated in the 20th century."},
+      {w:"hibernate",ph:"/ˈhaɪbəneɪt/",t:"v",cn:"冬眠",def:"to spend the winter in a dormant state",ex:"Bears hibernate during the cold winter months."},
+      {w:"tolerate",ph:"/ˈtɒləreɪt/",t:"v",cn:"忍受；耐受",def:"to allow or endure something unpleasant",ex:"Some plants can tolerate extreme drought."},
+    ]
+  },
+  {
+    id: 10, title: "Reaching for the Skies",
+    words: [
+      {w:"asteroid",ph:"/ˈæstərɔɪd/",t:"n",cn:"小行星",def:"a small rocky body orbiting the sun",ex:"An asteroid impact may have caused the dinosaurs' extinction."},
+      {w:"astronaut",ph:"/ˈæstrənɔːt/",t:"n",cn:"宇航员",def:"a person trained to travel in a spacecraft",ex:"She dreamed of becoming an astronaut."},
+      {w:"atmosphere",ph:"/ˈætməsfɪə/",t:"n",cn:"大气层；气氛",def:"the layer of gases surrounding the Earth",ex:"The atmosphere protects Earth from solar radiation."},
+      {w:"cosmos",ph:"/ˈkɒzmɒs/",t:"n",cn:"宇宙",def:"the universe seen as a well-ordered whole",ex:"Scientists continue to explore the cosmos."},
+      {w:"crater",ph:"/ˈkreɪtə/",t:"n",cn:"陨石坑；火山口",def:"a large bowl-shaped hole caused by an explosion or impact",ex:"The surface of the moon is covered in craters."},
+      {w:"debris",ph:"/ˈdeɪbriː/",t:"n",cn:"碎片；残骸",def:"scattered fragments, especially after an explosion",ex:"Space debris poses risks to satellites."},
+      {w:"exploration",ph:"/ˌekspləˈreɪʃən/",t:"n",cn:"探索，勘探",def:"the action of exploring an unfamiliar area",ex:"Space exploration has expanded human knowledge enormously."},
+      {w:"galaxy",ph:"/ˈɡæləksi/",t:"n",cn:"星系",def:"a system of millions of stars held together by gravity",ex:"Our solar system is part of the Milky Way galaxy."},
+      {w:"gravity",ph:"/ˈɡrævɪti/",t:"n",cn:"重力",def:"the force that attracts objects towards each other",ex:"Without gravity, astronauts float in space."},
+      {w:"meteor",ph:"/ˈmiːtiə/",t:"n",cn:"流星",def:"a small body of matter from outer space that enters Earth's atmosphere",ex:"We watched meteors shoot across the night sky."},
+      {w:"orbit",ph:"/ˈɔːbɪt/",t:"n",cn:"轨道；运行轨迹",def:"the curved path of an object around a star or planet",ex:"The satellite is in a low Earth orbit."},
+      {w:"planet",ph:"/ˈplænɪt/",t:"n",cn:"行星",def:"a large celestial body orbiting a star",ex:"Earth is the third planet from the Sun."},
+      {w:"radiation",ph:"/ˌreɪdiˈeɪʃən/",t:"n",cn:"辐射",def:"the emission of energy as electromagnetic waves",ex:"Astronauts are exposed to high levels of radiation in space."},
+      {w:"satellite",ph:"/ˈsætəlaɪt/",t:"n",cn:"卫星；人造卫星",def:"a natural or artificial body orbiting a larger one",ex:"GPS relies on a network of satellites."},
+      {w:"solar system",ph:"/ˈsəʊlə ˈsɪstəm/",t:"ph",cn:"太阳系",def:"the Sun and all the celestial bodies orbiting around it",ex:"Our solar system has eight planets."},
+      {w:"weightlessness",ph:"/ˈweɪtləsnəs/",t:"n",cn:"失重状态",def:"the condition of having no apparent weight in space",ex:"Astronauts experience weightlessness on the ISS."},
+      {w:"commercial",ph:"/kəˈmɜːʃəl/",t:"adj",cn:"商业的",def:"relating to buying and selling; profit-driven",ex:"Commercial space flights are now a reality."},
+      {w:"gravitational",ph:"/ˌɡrævɪˈteɪʃənəl/",t:"adj",cn:"重力的，引力的",def:"relating to the force of gravity",ex:"The gravitational pull of the Moon causes tides."},
+      {w:"inevitable",ph:"/ɪnˈevɪtəbəl/",t:"adj",cn:"不可避免的",def:"certain to happen; unavoidable",ex:"Some scientists believe a major asteroid impact is inevitable."},
+      {w:"solar",ph:"/ˈsəʊlə/",t:"adj",cn:"太阳的",def:"relating to or determined by the sun",ex:"Solar energy is a clean and renewable resource."},
+      {w:"uninhabitable",ph:"/ˌʌnɪnˈhæbɪtəbəl/",t:"adj",cn:"不适合居住的",def:"not suitable for living in",ex:"Mars is currently uninhabitable."},
+      {w:"explore",ph:"/ɪkˈsplɔː/",t:"v",cn:"探索，探险",def:"to travel through an unfamiliar area to learn about it",ex:"Probes have explored the outer planets."},
+      {w:"orbit",ph:"/ˈɔːbɪt/",t:"v",cn:"绕轨道运行",def:"to move around a larger object in a curved path",ex:"The International Space Station orbits the Earth."},
+      {w:"propel",ph:"/prəˈpel/",t:"v",cn:"推进，驱动",def:"to drive or push something forward",ex:"Rockets propel spacecraft beyond the atmosphere."},
+      {w:"sustain",ph:"/səˈsteɪn/",t:"v",cn:"维持；支撑",def:"to keep something going over time",ex:"No current planet can sustain life as easily as Earth."},
+    ]
+  },
+  {
+    id: 11, title: "Design and Innovation",
+    words: [
+      {w:"balcony",ph:"/ˈbælkəni/",t:"n",cn:"阳台",def:"a platform projecting from the wall of a building",ex:"The apartment has a large balcony with sea views."},
+      {w:"brick",ph:"/brɪk/",t:"n",cn:"砖块",def:"a small rectangular block used in building",ex:"The old building was made of red brick."},
+      {w:"ceiling",ph:"/ˈsiːlɪŋ/",t:"n",cn:"天花板",def:"the upper interior surface of a room",ex:"The church had a beautifully painted ceiling."},
+      {w:"concrete",ph:"/ˈkɒŋkriːt/",t:"n",cn:"混凝土",def:"building material made of cement, sand, and water",ex:"Most modern buildings are made of concrete."},
+      {w:"construction",ph:"/kənˈstrʌkʃən/",t:"n",cn:"建筑，施工",def:"the building of structures",ex:"The construction of the new bridge took three years."},
+      {w:"cottage",ph:"/ˈkɒtɪdʒ/",t:"n",cn:"小屋，村舍",def:"a small simple house, typically in the countryside",ex:"They rented a cosy cottage for their holiday."},
+      {w:"design",ph:"/dɪˈzaɪn/",t:"n",cn:"设计，方案",def:"a plan or drawing made before something is built",ex:"The architect presented her design to the committee."},
+      {w:"device",ph:"/dɪˈvaɪs/",t:"n",cn:"装置，设备",def:"an instrument or piece of equipment made for a purpose",ex:"The smoke detector is a life-saving device."},
+      {w:"elevator",ph:"/ˈelɪveɪtə/",t:"n",cn:"电梯",def:"a platform or enclosure raised to upper floors",ex:"The elevator was out of order, so we took the stairs."},
+      {w:"engineering",ph:"/ˌendʒɪˈnɪərɪŋ/",t:"n",cn:"工程学",def:"the branch of science dealing with the design of structures",ex:"Civil engineering shapes the buildings around us."},
+      {w:"frame",ph:"/freɪm/",t:"n",cn:"框架，结构",def:"a rigid structure that supports something",ex:"The steel frame of the skyscraper was impressive."},
+      {w:"gadget",ph:"/ˈɡædʒɪt/",t:"n",cn:"小工具，小装置",def:"a small mechanical device or tool",ex:"The kitchen was full of clever gadgets."},
+      {w:"innovation",ph:"/ˌɪnəˈveɪʃən/",t:"n",cn:"创新，革新",def:"a new method or product; the process of innovating",ex:"Innovation is key to staying competitive."},
+      {w:"invention",ph:"/ɪnˈvenʃən/",t:"n",cn:"发明",def:"the creation of something not previously existing",ex:"The invention of the wheel changed civilisation."},
+      {w:"landmark",ph:"/ˈlændmɑːk/",t:"n",cn:"地标；里程碑",def:"a recognisable feature used as a point of reference",ex:"The Eiffel Tower is a famous Parisian landmark."},
+      {w:"skyscraper",ph:"/ˈskaɪˌskreɪpə/",t:"n",cn:"摩天大楼",def:"a very tall building",ex:"New York is famous for its skyscrapers."},
+      {w:"staircase",ph:"/ˈsteəkeɪs/",t:"n",cn:"楼梯",def:"a set of stairs and its surrounding structure",ex:"The spiral staircase was an architectural masterpiece."},
+      {w:"steel",ph:"/stiːl/",t:"n",cn:"钢铁",def:"a strong hard alloy of iron and carbon",ex:"Steel is widely used in modern construction."},
+      {w:"structure",ph:"/ˈstrʌktʃə/",t:"n",cn:"结构，建筑物",def:"something built or constructed; the way parts are arranged",ex:"The structure of the bridge is remarkably elegant."},
+      {w:"timber",ph:"/ˈtɪmbə/",t:"n",cn:"木材，木料",def:"wood as a building material",ex:"Traditional houses in the region are built from timber."},
+      {w:"conventional",ph:"/kənˈvenʃənəl/",t:"adj",cn:"传统的，惯例的",def:"based on what is generally done or accepted",ex:"The design was unconventional and striking."},
+      {w:"innovative",ph:"/ˈɪnəveɪtɪv/",t:"adj",cn:"创新的，有革新性的",def:"introducing new ideas; original and creative",ex:"The company is known for its innovative products."},
+      {w:"spacious",ph:"/ˈspeɪʃəs/",t:"adj",cn:"宽敞的",def:"having ample space; roomy",ex:"The new office is more spacious than the old one."},
+      {w:"state-of-the-art",ph:"/ˌsteɪt əv ðɪ ˈɑːt/",t:"adj",cn:"最先进的",def:"using the most modern techniques or equipment",ex:"The hospital has state-of-the-art medical equipment."},
+      {w:"construct",ph:"/kənˈstrʌkt/",t:"v",cn:"建造，构建",def:"to build or erect something",ex:"Engineers constructed the bridge in two years."},
+      {w:"demolish",ph:"/dɪˈmɒlɪʃ/",t:"v",cn:"拆除，推倒",def:"to pull or knock down a building",ex:"The old factory was demolished to build apartments."},
+      {w:"design",ph:"/dɪˈzaɪn/",t:"v",cn:"设计",def:"to plan or create something by drawing a plan",ex:"She designed the new city hall."},
+      {w:"renovate",ph:"/ˈrenəveɪt/",t:"v",cn:"翻新，修缮",def:"to restore a building to good condition",ex:"They renovated the old farmhouse."},
+    ]
+  },
+  {
+    id: 12, title: "Information Technology",
+    words: [
+      {w:"computerisation",ph:"/kəmˌpjuːtəraɪˈzeɪʃən/",t:"n",cn:"计算机化",def:"the conversion of a process to be controlled by computers",ex:"Computerisation has transformed the banking sector."},
+      {w:"data",ph:"/ˈdeɪtə/",t:"n",cn:"数据，资料",def:"facts and statistics collected for reference or analysis",ex:"The researchers collected data over five years."},
+      {w:"device",ph:"/dɪˈvaɪs/",t:"n",cn:"设备，仪器",def:"a piece of electronic equipment",ex:"Smartphones are the most widely used digital devices."},
+      {w:"function",ph:"/ˈfʌŋkʃən/",t:"n",cn:"功能，作用",def:"the purpose or role of something",ex:"The main function of the app is to track fitness."},
+      {w:"gadget",ph:"/ˈɡædʒɪt/",t:"n",cn:"小工具，电子产品",def:"a small electronic device",ex:"He always has the latest tech gadgets."},
+      {w:"memory",ph:"/ˈmeməri/",t:"n",cn:"内存；存储器",def:"a device used for storing computer data",ex:"This laptop has 16GB of memory."},
+      {w:"patent",ph:"/ˈpeɪtənt/",t:"n",cn:"专利",def:"a government licence giving exclusive rights to an invention",ex:"She applied for a patent for her invention."},
+      {w:"program",ph:"/ˈprəʊɡræm/",t:"n",cn:"程序，软件",def:"a set of instructions for a computer",ex:"The new program simplifies data entry."},
+      {w:"prototype",ph:"/ˈprəʊtətaɪp/",t:"n",cn:"原型",def:"an early sample or model of something",ex:"The engineers tested a prototype of the new phone."},
+      {w:"remote control",ph:"/rɪˈməʊt kənˈtrəʊl/",t:"n",cn:"遥控器",def:"a device for controlling a machine from a distance",ex:"He lost the remote control for the TV."},
+      {w:"silicon chip",ph:"/ˈsɪlɪkən tʃɪp/",t:"n",cn:"芯片",def:"a tiny piece of silicon used in electronic circuits",ex:"Modern computers rely on tiny silicon chips."},
+      {w:"technology",ph:"/tekˈnɒlədʒi/",t:"n",cn:"技术，科技",def:"the application of scientific knowledge for practical purposes",ex:"Technology is advancing at an incredible pace."},
+      {w:"telecommunications",ph:"/ˌtelɪkəˌmjuːnɪˈkeɪʃənz/",t:"n",cn:"电信，远程通信",def:"communication over long distances electronically",ex:"Telecommunications technology has shrunk the world."},
+      {w:"vision",ph:"/ˈvɪʒən/",t:"n",cn:"愿景；视野",def:"an idea or plan of what should happen in the future",ex:"The CEO had a clear vision for the company."},
+      {w:"compact",ph:"/ˈkɒmpækt/",t:"adj",cn:"紧凑的，小巧的",def:"closely or neatly packed; small in size",ex:"The new phone is compact and powerful."},
+      {w:"computerised",ph:"/kəmˈpjuːtəraɪzd/",t:"adj",cn:"计算机化的",def:"converted to operate by computer",ex:"The library now has a fully computerised catalogue."},
+      {w:"cutting-edge",ph:"/ˈkʌtɪŋ edʒ/",t:"adj",cn:"尖端的，最先进的",def:"at the forefront of technological development",ex:"The lab uses cutting-edge equipment."},
+      {w:"digital",ph:"/ˈdɪdʒɪtəl/",t:"adj",cn:"数字的",def:"relating to or using digital technology",ex:"We live in a digital age."},
+      {w:"portable",ph:"/ˈpɔːtəbəl/",t:"adj",cn:"便携的",def:"able to be easily carried or moved",ex:"A portable charger is essential for long trips."},
+      {w:"up-to-date",ph:"/ˌʌptəˈdeɪt/",t:"adj",cn:"最新的，最近的",def:"incorporating the latest information",ex:"Make sure your software is up-to-date."},
+      {w:"virtual",ph:"/ˈvɜːtʃuəl/",t:"adj",cn:"虚拟的",def:"not physically existing but simulated by software",ex:"Virtual meetings have become the norm."},
+      {w:"access",ph:"/ˈækses/",t:"v",cn:"访问，使用",def:"to gain entry to or use of a computer system",ex:"You can access the files from anywhere."},
+      {w:"connect",ph:"/kəˈnekt/",t:"v",cn:"连接",def:"to link or join to something",ex:"Connect your device to the Wi-Fi network."},
+      {w:"download",ph:"/ˌdaʊnˈləʊd/",t:"v",cn:"下载",def:"to copy data from a server to your computer",ex:"You can download the app for free."},
+      {w:"revolutionise",ph:"/ˌrevəˈluːʃənaɪz/",t:"v",cn:"彻底改变，革命性改变",def:"to change something completely and fundamentally",ex:"The internet has revolutionised how we communicate."},
+      {w:"scroll",ph:"/skrəʊl/",t:"v",cn:"滚动（屏幕）",def:"to move text on a screen by scrolling",ex:"She scrolled through her social media feed."},
+      {w:"store",ph:"/stɔː/",t:"v",cn:"存储，储存",def:"to keep data in a computer",ex:"Cloud services store your data securely."},
+      {w:"surpass",ph:"/səˈpɑːs/",t:"v",cn:"超越，超过",def:"to exceed or be greater than",ex:"AI has surpassed human performance in many tasks."},
+    ]
+  },
+  {
+    id: 13, title: "The Modern World",
+    words: [
+      {w:"brand",ph:"/brænd/",t:"n",cn:"品牌",def:"a type of product made by a company",ex:"She only buys well-known brands."},
+      {w:"culture",ph:"/ˈkʌltʃə/",t:"n",cn:"文化",def:"the ideas and customs of a particular society",ex:"Every country has its own unique culture."},
+      {w:"demographics",ph:"/ˌdeməˈɡræfɪks/",t:"n",cn:"人口统计",def:"statistical data relating to a population",ex:"The demographics of cities are changing rapidly."},
+      {w:"development",ph:"/dɪˈveləpmənt/",t:"n",cn:"发展，开发",def:"the process of growing or being developed",ex:"Economic development requires investment."},
+      {w:"diversity",ph:"/daɪˈvɜːsɪti/",t:"n",cn:"多样性",def:"the state of having a variety of different things",ex:"Cultural diversity enriches societies."},
+      {w:"globalisation",ph:"/ˌɡləʊbəlaɪˈzeɪʃən/",t:"n",cn:"全球化",def:"the process by which the world becomes interconnected",ex:"Globalisation has boosted international trade."},
+      {w:"hindsight",ph:"/ˈhaɪndsaɪt/",t:"n",cn:"事后认识，后见之明",def:"understanding of a situation only after it has happened",ex:"In hindsight, the decision was a mistake."},
+      {w:"identity",ph:"/aɪˈdentɪti/",t:"n",cn:"身份；特性",def:"the characteristics that define a person or group",ex:"Cultural identity is important to many people."},
+      {w:"implication",ph:"/ˌɪmplɪˈkeɪʃən/",t:"n",cn:"含义；影响",def:"a likely consequence or suggested conclusion",ex:"The implications of the policy are far-reaching."},
+      {w:"impact",ph:"/ˈɪmpækt/",t:"n",cn:"影响，冲击",def:"a marked effect or influence",ex:"Social media has a huge impact on young people."},
+      {w:"influence",ph:"/ˈɪnfluəns/",t:"n",cn:"影响力",def:"the capacity to have an effect on someone or something",ex:"Parents have a major influence on their children."},
+      {w:"monopoly",ph:"/məˈnɒpəli/",t:"n",cn:"垄断",def:"exclusive possession or control of the supply of a product",ex:"The company had a monopoly on the local market."},
+      {w:"multiculturalism",ph:"/ˌmʌltiˈkʌltʃərəlɪzəm/",t:"n",cn:"多元文化主义",def:"the coexistence of diverse cultures in a society",ex:"Multiculturalism is a feature of many modern cities."},
+      {w:"percentage",ph:"/pəˈsentɪdʒ/",t:"n",cn:"百分比",def:"a rate or proportion expressed as a fraction of 100",ex:"A high percentage of students study online."},
+      {w:"population",ph:"/ˌpɒpjʊˈleɪʃən/",t:"n",cn:"人口",def:"all the inhabitants of a place",ex:"The world's population is over 8 billion."},
+      {w:"prediction",ph:"/prɪˈdɪkʃən/",t:"n",cn:"预测，预言",def:"a statement about a future event",ex:"Accurate predictions are hard in social science."},
+      {w:"proportion",ph:"/prəˈpɔːʃən/",t:"n",cn:"比例，份额",def:"a part or share of a whole",ex:"A large proportion of adults now work from home."},
+      {w:"statistics",ph:"/stəˈtɪstɪks/",t:"n",cn:"统计数据",def:"numerical data collected for analysis",ex:"The statistics show a clear upward trend."},
+      {w:"trend",ph:"/trend/",t:"n",cn:"趋势",def:"a general direction in which something is developing",ex:"There is a trend towards working from home."},
+      {w:"ageing",ph:"/ˈeɪdʒɪŋ/",t:"adj",cn:"老龄化的",def:"growing old; becoming older in structure",ex:"An ageing population creates pressure on healthcare."},
+      {w:"global",ph:"/ˈɡləʊbəl/",t:"adj",cn:"全球的",def:"relating to the whole world",ex:"Climate change is a global challenge."},
+      {w:"multicultural",ph:"/ˌmʌltiˈkʌltʃərəl/",t:"adj",cn:"多文化的",def:"relating to or containing people of many cultures",ex:"London is one of the world's most multicultural cities."},
+      {w:"sceptical",ph:"/ˈskeptɪkəl/",t:"adj",cn:"持怀疑态度的",def:"not easily convinced; doubtful",ex:"Many economists are sceptical about the forecast."},
+      {w:"contribute",ph:"/kənˈtrɪbjuːt/",t:"v",cn:"贡献；促成",def:"to give something to help achieve a result",ex:"Everyone should contribute to reducing pollution."},
+      {w:"decline",ph:"/dɪˈklaɪn/",t:"v",cn:"下降，减少",def:"to become smaller, fewer, or less",ex:"Biodiversity is declining at an alarming rate."},
+      {w:"dominate",ph:"/ˈdɒmɪneɪt/",t:"v",cn:"主导，支配",def:"to have a powerful influence over",ex:"Large corporations dominate many industries."},
+      {w:"indicate",ph:"/ˈɪndɪkeɪt/",t:"v",cn:"表明，指示",def:"to point out or make clear",ex:"Research indicates a link between diet and mood."},
+      {w:"migrate",ph:"/maɪˈɡreɪt/",t:"v",cn:"迁移，移民",def:"to move from one place or country to another",ex:"Millions migrate to cities each year for work."},
+    ]
+  },
+  {
+    id: 14, title: "Urbanisation",
+    words: [
+      {w:"benefit",ph:"/ˈbenɪfɪt/",t:"n",cn:"好处，利益",def:"an advantage or positive effect",ex:"City living offers many benefits, including job opportunities."},
+      {w:"challenge",ph:"/ˈtʃælɪndʒ/",t:"n",cn:"挑战",def:"a task that requires great effort or skill",ex:"Urban overcrowding is a major challenge."},
+      {w:"compromise",ph:"/ˈkɒmprəmaɪz/",t:"n",cn:"妥协，折中",def:"an agreement reached by mutual concession",ex:"The plan was a compromise between developers and residents."},
+      {w:"dilemma",ph:"/dɪˈlemə/",t:"n",cn:"两难困境",def:"a situation in which a difficult choice must be made",ex:"The city faces a dilemma: growth vs. sustainability."},
+      {w:"infrastructure",ph:"/ˈɪnfrəˌstrʌktʃə/",t:"n",cn:"基础设施",def:"the basic physical systems serving a community",ex:"Poor infrastructure limits economic growth."},
+      {w:"megacity",ph:"/ˈmeɡəˌsɪti/",t:"n",cn:"超大城市",def:"a very large city, typically with over 10 million people",ex:"Tokyo is the world's largest megacity."},
+      {w:"migrant",ph:"/ˈmaɪɡrənt/",t:"n",cn:"移民，迁移者",def:"a person who moves from one place to another",ex:"Millions of rural migrants move to cities each year."},
+      {w:"obstacle",ph:"/ˈɒbstəkəl/",t:"n",cn:"障碍，阻碍",def:"a thing that blocks progress",ex:"Poverty is a major obstacle to development."},
+      {w:"overpopulation",ph:"/ˌəʊvəˌpɒpjʊˈleɪʃən/",t:"n",cn:"人口过剩",def:"the condition of having too many people in an area",ex:"Overpopulation creates pressure on resources."},
+      {w:"poverty",ph:"/ˈpɒvəti/",t:"n",cn:"贫困，贫穷",def:"the state of being extremely poor",ex:"Urbanisation has reduced poverty in some regions."},
+      {w:"resolution",ph:"/ˌrezəˈluːʃən/",t:"n",cn:"解决方案；决心",def:"a firm decision or solution to a problem",ex:"A resolution to the housing crisis is urgently needed."},
+      {w:"setback",ph:"/ˈsetbæk/",t:"n",cn:"挫折，倒退",def:"a reversal or check in progress",ex:"The project suffered a major setback."},
+      {w:"solution",ph:"/səˈluːʃən/",t:"n",cn:"解决方案",def:"a means of solving a problem",ex:"Creative solutions are needed for urban traffic problems."},
+      {w:"tolerance",ph:"/ˈtɒlərəns/",t:"n",cn:"容忍，包容",def:"the ability or willingness to tolerate something",ex:"Living in a multicultural city requires tolerance."},
+      {w:"urbanisation",ph:"/ˌɜːbənaɪˈzeɪʃən/",t:"n",cn:"城市化",def:"the process by which towns and cities grow larger",ex:"Rapid urbanisation has transformed rural landscapes."},
+      {w:"adequate",ph:"/ˈædɪkwɪt/",t:"adj",cn:"足够的，合适的",def:"satisfactory or acceptable in quality or quantity",ex:"Not everyone has access to adequate housing."},
+      {w:"booming",ph:"/ˈbuːmɪŋ/",t:"adj",cn:"繁荣的，迅速发展的",def:"experiencing a period of rapid growth",ex:"The city has a booming tech sector."},
+      {w:"crowded",ph:"/ˈkraʊdɪd/",t:"adj",cn:"拥挤的",def:"filled with too many people or things",ex:"Public transport in the city is always crowded."},
+      {w:"isolated",ph:"/ˈaɪsəleɪtɪd/",t:"adj",cn:"孤立的，偏僻的",def:"far from other places or people",ex:"Some rural communities are isolated from services."},
+      {w:"pressing",ph:"/ˈpresɪŋ/",t:"adj",cn:"紧迫的，急迫的",def:"requiring urgent attention",ex:"Housing is a pressing issue in many cities."},
+      {w:"staggering",ph:"/ˈstæɡərɪŋ/",t:"adj",cn:"惊人的，令人震惊的",def:"deeply shocking or astonishing",ex:"The city grew at a staggering rate."},
+      {w:"address",ph:"/əˈdres/",t:"v",cn:"处理，应对",def:"to think about and deal with a problem",ex:"The government must address the housing shortage."},
+      {w:"aggravate",ph:"/ˈæɡrəveɪt/",t:"v",cn:"加重，使恶化",def:"to make a problem or situation worse",ex:"Rapid population growth can aggravate urban poverty."},
+      {w:"deteriorate",ph:"/dɪˈtɪəriəreɪt/",t:"v",cn:"恶化，变差",def:"to become progressively worse",ex:"Living conditions in slums can deteriorate rapidly."},
+      {w:"exacerbate",ph:"/ɪɡˈzæsəbeɪt/",t:"v",cn:"加剧，使更严重",def:"to make a problem worse",ex:"Inequality can exacerbate social tensions."},
+      {w:"flourish",ph:"/ˈflʌrɪʃ/",t:"v",cn:"蓬勃发展，繁荣",def:"to grow or develop in a healthy way",ex:"Local businesses flourish in vibrant city centres."},
+      {w:"modify",ph:"/ˈmɒdɪfaɪ/",t:"v",cn:"修改，调整",def:"to make changes to improve something",ex:"Urban planners must modify their approach."},
+      {w:"overcome",ph:"/ˌəʊvəˈkʌm/",t:"v",cn:"克服，战胜",def:"to succeed in dealing with a challenge",ex:"Cities must overcome the challenges of rapid growth."},
+      {w:"transform",ph:"/trænsˈfɔːm/",t:"v",cn:"改变，转变",def:"to make a thorough change in the form or nature of",ex:"Investment has transformed the city centre."},
+    ]
+  },
+  {
+    id: 15, title: "The Green Revolution",
+    words: [
+      {w:"acid rain",ph:"/ˈæsɪd reɪn/",t:"n",cn:"酸雨",def:"rainfall made acidic by pollution",ex:"Acid rain has damaged forests across Europe."},
+      {w:"biodiversity",ph:"/ˌbaɪəʊdaɪˈvɜːsɪti/",t:"n",cn:"生物多样性",def:"the variety of life in the world or in a habitat",ex:"Biodiversity is declining due to habitat loss."},
+      {w:"climate change",ph:"/ˈklaɪmɪt tʃeɪndʒ/",t:"ph",cn:"气候变化",def:"long-term shifts in temperatures and weather patterns",ex:"Climate change is the most pressing challenge of our time."},
+      {w:"contamination",ph:"/kənˌtæmɪˈneɪʃən/",t:"n",cn:"污染，污染物",def:"the action of making something impure or harmful",ex:"Water contamination is a serious public health issue."},
+      {w:"deforestation",ph:"/diːˌfɒrɪˈsteɪʃən/",t:"n",cn:"砍伐森林",def:"the action of clearing forest to use the land",ex:"Deforestation in the Amazon is accelerating."},
+      {w:"disposal",ph:"/dɪˈspəʊzəl/",t:"n",cn:"处置，处理",def:"the action of throwing away or getting rid of something",ex:"The safe disposal of nuclear waste is crucial."},
+      {w:"drought",ph:"/draʊt/",t:"n",cn:"干旱",def:"a prolonged period of abnormally low rainfall",ex:"The region is suffering from a severe drought."},
+      {w:"ecosystem",ph:"/ˈiːkəʊˌsɪstəm/",t:"n",cn:"生态系统",def:"a biological community of interacting organisms",ex:"Oceans are the world's most important ecosystem."},
+      {w:"emission",ph:"/ɪˈmɪʃən/",t:"n",cn:"排放（物）",def:"the production and release of pollution",ex:"Carbon emissions must be reduced urgently."},
+      {w:"erosion",ph:"/ɪˈrəʊʒən/",t:"n",cn:"侵蚀，腐蚀",def:"the gradual wearing away of rock or soil",ex:"Coastal erosion threatens many settlements."},
+      {w:"fertilizer",ph:"/ˈfɜːtɪlaɪzə/",t:"n",cn:"肥料",def:"a substance added to soil to help plants grow",ex:"Overuse of fertilizers pollutes water supplies."},
+      {w:"flood",ph:"/flʌd/",t:"n",cn:"洪水",def:"an overflow of water over land normally dry",ex:"Extreme rainfall caused catastrophic floods."},
+      {w:"food chain",ph:"/fuːd tʃeɪn/",t:"n",cn:"食物链",def:"a series of organisms where each is food for the next",ex:"Pesticides can disrupt the food chain."},
+      {w:"fumes",ph:"/fjuːmz/",t:"n",cn:"烟雾，废气",def:"gas or vapour that smells unpleasant or is harmful",ex:"Car exhaust fumes pollute urban air."},
+      {w:"greenhouse gases",ph:"/ˈɡriːnhaʊs ɡæsɪz/",t:"ph",cn:"温室气体",def:"gases that trap heat in the atmosphere",ex:"Carbon dioxide is the main greenhouse gas."},
+      {w:"impact",ph:"/ˈɪmpækt/",t:"n",cn:"影响，冲击",def:"a marked effect on someone or something",ex:"The impact of pollution on health is enormous."},
+      {w:"pollutant",ph:"/pəˈluːtənt/",t:"n",cn:"污染物",def:"a substance that pollutes the environment",ex:"Heavy metals are dangerous pollutants."},
+      {w:"pollution",ph:"/pəˈluːʃən/",t:"n",cn:"污染",def:"the presence of harmful substances in the environment",ex:"Air pollution causes millions of deaths annually."},
+      {w:"refuse",ph:"/ˈrefjuːs/",t:"n",cn:"垃圾，废弃物",def:"waste material; rubbish",ex:"The city struggles to manage the large volumes of refuse."},
+      {w:"waste",ph:"/weɪst/",t:"n",cn:"废物，浪费",def:"material discarded as no longer useful",ex:"Reducing waste is essential for sustainability."},
+      {w:"achievable",ph:"/əˈtʃiːvəbəl/",t:"adj",cn:"可实现的",def:"able to be achieved or accomplished",ex:"Zero carbon emissions may be an achievable target."},
+      {w:"beneficial",ph:"/ˌbenɪˈfɪʃəl/",t:"adj",cn:"有益的，有利的",def:"resulting in good; favourable",ex:"Solar energy is beneficial for the environment."},
+      {w:"contaminated",ph:"/kənˈtæmɪneɪtɪd/",t:"adj",cn:"被污染的",def:"made impure or poisonous by pollutants",ex:"The contaminated water supply caused illness."},
+      {w:"devastating",ph:"/ˈdevəsteɪtɪŋ/",t:"adj",cn:"毁灭性的",def:"causing severe shock, distress, or destruction",ex:"The hurricane had a devastating impact on the coast."},
+      {w:"environmental",ph:"/ɪnˌvaɪrənˈmentəl/",t:"adj",cn:"环境的",def:"relating to the natural environment",ex:"Environmental protection is a global priority."},
+      {w:"irreversible",ph:"/ˌɪrɪˈvɜːsɪbəl/",t:"adj",cn:"不可逆的",def:"not able to be undone or altered",ex:"Some forms of environmental damage are irreversible."},
+      {w:"sustainable",ph:"/səˈsteɪnəbəl/",t:"adj",cn:"可持续的",def:"able to be maintained without depleting resources",ex:"We need a sustainable approach to energy use."},
+      {w:"confront",ph:"/kənˈfrʌnt/",t:"v",cn:"面对，应对",def:"to face and deal with a difficult situation",ex:"Society must confront the reality of climate change."},
+      {w:"contaminate",ph:"/kənˈtæmɪneɪt/",t:"v",cn:"污染，毒化",def:"to make something harmful or impure",ex:"Industrial waste contaminated the river."},
+      {w:"threaten",ph:"/ˈθretən/",t:"v",cn:"威胁",def:"to be likely to cause harm or danger",ex:"Rising sea levels threaten coastal cities."},
+    ]
+  },
+  {
+    id: 16, title: "The Energy Crisis",
+    words: [
+      {w:"atmosphere",ph:"/ˈætməsfɪə/",t:"n",cn:"大气层；气氛",def:"the layer of gases surrounding Earth",ex:"Burning fossil fuels pollutes the atmosphere."},
+      {w:"biofuel",ph:"/ˈbaɪəʊfjuːəl/",t:"n",cn:"生物燃料",def:"fuel derived from biological materials",ex:"Biofuels are an alternative to petroleum."},
+      {w:"carbon dioxide",ph:"/ˈkɑːbən daɪˈɒksaɪd/",t:"n",cn:"二氧化碳",def:"a colourless gas produced by combustion",ex:"Carbon dioxide is the main driver of climate change."},
+      {w:"crisis",ph:"/ˈkraɪsɪs/",t:"n",cn:"危机",def:"a time of intense difficulty or danger",ex:"The world faces an energy crisis."},
+      {w:"electricity",ph:"/ɪˌlekˈtrɪsɪti/",t:"n",cn:"电力",def:"a form of energy from charged particles",ex:"Renewable sources now generate more electricity."},
+      {w:"emissions",ph:"/ɪˈmɪʃənz/",t:"n",cn:"排放量",def:"the production and release of gases into the air",ex:"Governments must cut emissions drastically."},
+      {w:"fossil fuel",ph:"/ˈfɒsəl fjuːəl/",t:"n",cn:"化石燃料",def:"a natural fuel formed from remains of organisms",ex:"Coal is the most polluting fossil fuel."},
+      {w:"fuel",ph:"/fjuːəl/",t:"n",cn:"燃料",def:"material burned to produce heat or power",ex:"The car ran out of fuel on the motorway."},
+      {w:"greenhouse gas",ph:"/ˈɡriːnhaʊs ɡæs/",t:"n",cn:"温室气体",def:"a gas that contributes to the greenhouse effect",ex:"Methane is a powerful greenhouse gas."},
+      {w:"resources",ph:"/rɪˈzɔːsɪz/",t:"n",cn:"资源",def:"a stock or supply of something that can be used",ex:"Fossil fuel resources are finite."},
+      {w:"turbine",ph:"/ˈtɜːbaɪn/",t:"n",cn:"涡轮机",def:"a machine for generating power from moving fluid",ex:"Wind turbines generate clean electricity."},
+      {w:"vehicle",ph:"/ˈviːɪkəl/",t:"n",cn:"交通工具，载体",def:"a machine used for transporting people or goods",ex:"Electric vehicles produce no direct emissions."},
+      {w:"alternative",ph:"/ɒlˈtɜːnətɪv/",t:"adj",cn:"替代的，备选的",def:"available as another possibility",ex:"We must develop alternative energy sources."},
+      {w:"critical",ph:"/ˈkrɪtɪkəl/",t:"adj",cn:"关键的，批判性的",def:"of the greatest importance; at a point of crisis",ex:"Reducing emissions is critical for survival."},
+      {w:"drastic",ph:"/ˈdræstɪk/",t:"adj",cn:"剧烈的，严厉的",def:"likely to have a strong or far-reaching effect",ex:"Drastic action is needed to reduce carbon output."},
+      {w:"eco-friendly",ph:"/ˈiːkəʊ ˌfrendli/",t:"adj",cn:"环保的",def:"not harmful to the environment",ex:"Eco-friendly products are increasingly popular."},
+      {w:"efficient",ph:"/ɪˈfɪʃənt/",t:"adj",cn:"高效的",def:"achieving maximum productivity with minimum waste",ex:"LED bulbs are more energy-efficient."},
+      {w:"nuclear",ph:"/ˈnjuːkliə/",t:"adj",cn:"核的",def:"relating to the nucleus of an atom; nuclear energy",ex:"Nuclear power is low-carbon but controversial."},
+      {w:"rechargeable",ph:"/riːˈtʃɑːdʒəbəl/",t:"adj",cn:"可充电的",def:"able to be recharged after use",ex:"Rechargeable batteries reduce electronic waste."},
+      {w:"renewable",ph:"/rɪˈnjuːəbəl/",t:"adj",cn:"可再生的",def:"not depleted when used; naturally replenished",ex:"Solar and wind are renewable energy sources."},
+      {w:"solar",ph:"/ˈsəʊlə/",t:"adj",cn:"太阳能的",def:"relating to or using energy from the sun",ex:"Solar panels have become cheaper in recent years."},
+      {w:"absorb",ph:"/əbˈzɔːb/",t:"v",cn:"吸收",def:"to take in energy or a substance",ex:"Dark surfaces absorb more heat from the sun."},
+      {w:"conserve",ph:"/kənˈsɜːv/",t:"v",cn:"节约，保护",def:"to protect or prevent waste of something",ex:"We must conserve energy at every opportunity."},
+      {w:"consume",ph:"/kənˈsjuːm/",t:"v",cn:"消耗，消费",def:"to use up a resource",ex:"Developed nations consume far more energy per person."},
+      {w:"deplete",ph:"/dɪˈpliːt/",t:"v",cn:"耗尽，减少",def:"to reduce in amount; to use up",ex:"We are rapidly depleting the Earth's resources."},
+      {w:"emit",ph:"/ɪˈmɪt/",t:"v",cn:"排放，发出",def:"to produce and release energy or gas",ex:"Cars emit carbon dioxide into the atmosphere."},
+      {w:"preserve",ph:"/prɪˈzɜːv/",t:"v",cn:"保护，保存",def:"to maintain something in its original state",ex:"We must preserve the environment for future generations."},
+      {w:"retain",ph:"/rɪˈteɪn/",t:"v",cn:"保留，保持",def:"to keep or continue to have something",ex:"Good insulation helps retain heat in buildings."},
+    ]
+  },
+  {
+    id: 17, title: "Talking Business",
+    words: [
+      {w:"advertisement",ph:"/ədˈvɜːtɪsmənt/",t:"n",cn:"广告",def:"a notice or announcement promoting a product",ex:"The advertisement attracted thousands of customers."},
+      {w:"campaign",ph:"/kæmˈpeɪn/",t:"n",cn:"活动，运动",def:"an organised course of action to achieve a goal",ex:"The marketing campaign was a great success."},
+      {w:"candidate",ph:"/ˈkændɪdɪt/",t:"n",cn:"候选人；申请人",def:"a person applying for a job or position",ex:"All candidates were interviewed by a panel."},
+      {w:"career",ph:"/kəˈrɪə/",t:"n",cn:"职业生涯",def:"an occupation with opportunities for advancement",ex:"She built a successful career in finance."},
+      {w:"colleague",ph:"/ˈkɒliːɡ/",t:"n",cn:"同事",def:"a person one works with in the same organisation",ex:"She shared the project with her colleagues."},
+      {w:"consumer",ph:"/kənˈsjuːmə/",t:"n",cn:"消费者",def:"a person who buys goods or services",ex:"Consumers are demanding more eco-friendly products."},
+      {w:"credibility",ph:"/ˌkredɪˈbɪlɪti/",t:"n",cn:"信誉，可信度",def:"the quality of being trusted and believed in",ex:"The brand's credibility suffered after the scandal."},
+      {w:"customer",ph:"/ˈkʌstəmə/",t:"n",cn:"顾客，客户",def:"a person who buys goods or services",ex:"The store values its regular customers."},
+      {w:"earnings",ph:"/ˈɜːnɪŋz/",t:"n",cn:"收入，薪酬",def:"money obtained in return for work",ex:"Her earnings doubled after the promotion."},
+      {w:"employee",ph:"/ɪmˈplɔɪiː/",t:"n",cn:"雇员，员工",def:"a person employed by an organisation",ex:"The company treats its employees very well."},
+      {w:"employer",ph:"/ɪmˈplɔɪə/",t:"n",cn:"雇主",def:"a person or organisation that employs people",ex:"A good employer invests in staff development."},
+      {w:"employment",ph:"/ɪmˈplɔɪmənt/",t:"n",cn:"就业，雇用",def:"the condition of having paid work",ex:"Youth unemployment remains high in many countries."},
+      {w:"income",ph:"/ˈɪŋkʌm/",t:"n",cn:"收入",def:"money received for work or investment",ex:"A higher income does not always mean greater happiness."},
+      {w:"industry",ph:"/ˈɪndəstri/",t:"n",cn:"行业，工业",def:"economic activity concerned with making products",ex:"The technology industry is growing rapidly."},
+      {w:"interview",ph:"/ˈɪntəvjuː/",t:"n",cn:"面试；采访",def:"a formal meeting to assess a job applicant",ex:"She prepared thoroughly for the job interview."},
+      {w:"management",ph:"/ˈmænɪdʒmənt/",t:"n",cn:"管理，管理层",def:"the process of dealing with a business",ex:"Strong management is essential for company success."},
+      {w:"market",ph:"/ˈmɑːkɪt/",t:"n",cn:"市场",def:"an area or arena where trade occurs",ex:"The company is expanding into Asian markets."},
+      {w:"occupation",ph:"/ˌɒkjʊˈpeɪʃən/",t:"n",cn:"职业，工作",def:"a person's job or profession",ex:"She listed her occupation as software engineer."},
+      {w:"profession",ph:"/prəˈfeʃən/",t:"n",cn:"职业，专业",def:"a paid occupation requiring training",ex:"Teaching is a noble profession."},
+      {w:"prospects",ph:"/ˈprɒspekts/",t:"n",cn:"前景，前途",def:"the likelihood of future success",ex:"Her career prospects are excellent."},
+      {w:"qualifications",ph:"/ˌkwɒlɪfɪˈkeɪʃənz/",t:"n",cn:"资格，资质",def:"a pass of an exam or official completion of a course",ex:"She has impressive qualifications for the job."},
+      {w:"salary",ph:"/ˈsæləri/",t:"n",cn:"薪水，工资",def:"a fixed regular payment for employment",ex:"She negotiated a higher salary."},
+      {w:"skills",ph:"/skɪlz/",t:"n",cn:"技能",def:"the ability to do something well",ex:"Communication skills are valued by all employers."},
+      {w:"workforce",ph:"/ˈwɜːkfɔːs/",t:"n",cn:"劳动力，员工队伍",def:"the people engaged in a particular activity",ex:"The company is expanding its workforce."},
+      {w:"casual",ph:"/ˈkæʒuəl/",t:"adj",cn:"临时的；随意的",def:"not permanent; relaxed and unconcerned",ex:"She took on casual work to earn extra money."},
+      {w:"demanding",ph:"/dɪˈmɑːndɪŋ/",t:"adj",cn:"要求高的，艰苦的",def:"requiring much effort or skill",ex:"The job is highly demanding but rewarding."},
+      {w:"economic",ph:"/ˌiːkəˈnɒmɪk/",t:"adj",cn:"经济的",def:"relating to the economy or finance",ex:"The country is facing economic difficulties."},
+      {w:"exhausting",ph:"/ɪɡˈzɔːstɪŋ/",t:"adj",cn:"令人精疲力竭的",def:"making one feel very tired",ex:"The long working hours are exhausting."},
+      {w:"redundant",ph:"/rɪˈdʌndənt/",t:"adj",cn:"多余的；被裁员的",def:"no longer needed; made jobless due to restructuring",ex:"Many workers were made redundant during the recession."},
+      {w:"apply",ph:"/əˈplaɪ/",t:"v",cn:"申请；应用",def:"to make a formal request for something",ex:"She applied for several jobs after graduation."},
+      {w:"compete",ph:"/kəmˈpiːt/",t:"v",cn:"竞争",def:"to strive against others for the same objective",ex:"Businesses must compete to survive."},
+      {w:"earn",ph:"/ɜːn/",t:"v",cn:"赚（钱），挣得",def:"to obtain money in return for work",ex:"He earns a good salary as a doctor."},
+      {w:"invest",ph:"/ɪnˈvest/",t:"v",cn:"投资",def:"to put money into a project to generate profit",ex:"It is wise to invest in education."},
+      {w:"retire",ph:"/rɪˈtaɪə/",t:"v",cn:"退休",def:"to leave employment, especially at a fixed age",ex:"She plans to retire at sixty."},
+    ]
+  },
+  {
+    id: 18, title: "The Law",
+    words: [
+      {w:"arson",ph:"/ˈɑːsən/",t:"n",cn:"纵火罪",def:"the criminal act of deliberately setting fire to property",ex:"He was convicted of arson."},
+      {w:"authority",ph:"/ɔːˈθɒrɪti/",t:"n",cn:"权力；权威",def:"the power or right to give orders or enforce rules",ex:"The police have authority to arrest suspects."},
+      {w:"burglary",ph:"/ˈbɜːɡləri/",t:"n",cn:"入室盗窃",def:"the crime of illegally entering a building and stealing",ex:"Burglary rates have fallen in recent years."},
+      {w:"crime",ph:"/kraɪm/",t:"n",cn:"犯罪，罪行",def:"an action that is against the law",ex:"Violent crime has been increasing in some cities."},
+      {w:"criminal",ph:"/ˈkrɪmɪnəl/",t:"n",cn:"罪犯",def:"a person who has committed a crime",ex:"The criminal was sentenced to ten years in prison."},
+      {w:"deterrent",ph:"/dɪˈterənt/",t:"n",cn:"威慑",def:"a thing that discourages an action",ex:"Harsh sentences act as a deterrent to crime."},
+      {w:"evidence",ph:"/ˈevɪdəns/",t:"n",cn:"证据",def:"available facts indicating whether something is true",ex:"The evidence against him was overwhelming."},
+      {w:"fraud",ph:"/frɔːd/",t:"n",cn:"欺诈，诈骗",def:"wrongful deception intended to gain an advantage",ex:"He was charged with financial fraud."},
+      {w:"imprisonment",ph:"/ɪmˈprɪzənmənt/",t:"n",cn:"监禁",def:"the state of being imprisoned",ex:"The offence carries a maximum of five years' imprisonment."},
+      {w:"inequality",ph:"/ˌɪnɪˈkwɒlɪti/",t:"n",cn:"不平等",def:"the state of not being equal, especially in wealth",ex:"Social inequality is linked to higher crime rates."},
+      {w:"intrusion",ph:"/ɪnˈtruːʒən/",t:"n",cn:"侵入，侵犯",def:"the action of entering without permission",ex:"The law protects citizens from intrusion into their privacy."},
+      {w:"judge",ph:"/dʒʌdʒ/",t:"n",cn:"法官",def:"a public official with authority to hear legal cases",ex:"The judge sentenced him to three years in prison."},
+      {w:"jury",ph:"/ˈdʒʊəri/",t:"n",cn:"陪审团",def:"a group of people who decide guilt in a court",ex:"The jury reached a unanimous verdict."},
+      {w:"lawyer",ph:"/ˈlɔːjə/",t:"n",cn:"律师",def:"a person qualified in law",ex:"She hired a lawyer to defend her case."},
+      {w:"motive",ph:"/ˈməʊtɪv/",t:"n",cn:"动机",def:"a reason for doing something",ex:"Police are still investigating the motive for the crime."},
+      {w:"murder",ph:"/ˈmɜːdə/",t:"n",cn:"谋杀",def:"the unlawful premeditated killing of another person",ex:"He was charged with murder."},
+      {w:"offence",ph:"/əˈfens/",t:"n",cn:"罪行，违法行为",def:"an act that violates a law or rule",ex:"Drink driving is a serious offence."},
+      {w:"prevention",ph:"/prɪˈvenʃən/",t:"n",cn:"预防，防止",def:"the action of stopping something from happening",ex:"Crime prevention is a key government priority."},
+      {w:"punishment",ph:"/ˈpʌnɪʃmənt/",t:"n",cn:"惩罚",def:"the act of penalising someone for wrongdoing",ex:"The punishment must fit the crime."},
+      {w:"victim",ph:"/ˈvɪktɪm/",t:"n",cn:"受害者",def:"a person harmed as a result of a crime",ex:"The victim was given support by the charity."},
+      {w:"criminal",ph:"/ˈkrɪmɪnəl/",t:"adj",cn:"犯罪的，刑事的",def:"relating to crime",ex:"He has a criminal record."},
+      {w:"guilty",ph:"/ˈɡɪlti/",t:"adj",cn:"有罪的",def:"having done a specified wrongful act",ex:"The jury found him guilty."},
+      {w:"innocent",ph:"/ˈɪnəsənt/",t:"adj",cn:"无辜的，清白的",def:"not guilty of a crime or offence",ex:"She was proved innocent after a long trial."},
+      {w:"intentional",ph:"/ɪnˈtenʃənəl/",t:"adj",cn:"故意的",def:"done on purpose; deliberate",ex:"The fire was not accidental but intentional."},
+      {w:"law-abiding",ph:"/ˈlɔː əˌbaɪdɪŋ/",t:"adj",cn:"守法的",def:"obedient to the laws of society",ex:"Most citizens are law-abiding."},
+      {w:"strict",ph:"/strɪkt/",t:"adj",cn:"严格的，严厉的",def:"demanding that rules are obeyed absolutely",ex:"The judge took a strict approach to the case."},
+      {w:"abolish",ph:"/əˈbɒlɪʃ/",t:"v",cn:"废除，取消",def:"to formally put an end to a law or system",ex:"Many countries have abolished the death penalty."},
+      {w:"deter",ph:"/dɪˈtɜː/",t:"v",cn:"威慑，阻止",def:"to discourage someone from doing something by threat",ex:"Tougher sentences may deter criminals."},
+      {w:"enforce",ph:"/ɪnˈfɔːs/",t:"v",cn:"执行，强制实施",def:"to compel compliance with a law or rule",ex:"The police must enforce the law fairly."},
+      {w:"imprison",ph:"/ɪmˈprɪzən/",t:"v",cn:"监禁，关押",def:"to put someone in prison",ex:"He was imprisoned for fraud."},
+      {w:"offend",ph:"/əˈfend/",t:"v",cn:"犯罪；冒犯",def:"to commit an illegal act; to cause displeasure",ex:"Young people who offend need rehabilitation."},
+      {w:"violate",ph:"/ˈvaɪəleɪt/",t:"v",cn:"违反，侵犯",def:"to break a rule or law",ex:"Corporations that violate regulations should be fined."},
+    ]
+  },
+  {
+    id: 19, title: "The Media",
+    words: [
+      {w:"access",ph:"/ˈækses/",t:"n",cn:"获取，使用权",def:"the means to approach or use something",ex:"Everyone should have access to reliable information."},
+      {w:"author",ph:"/ˈɔːθə/",t:"n",cn:"作者，作家",def:"the writer of a book, article, or report",ex:"The article was written by a well-known author."},
+      {w:"bias",ph:"/ˈbaɪəs/",t:"n",cn:"偏见，偏向",def:"an inclination or prejudice for or against something",ex:"Journalists must be aware of their own bias."},
+      {w:"censorship",ph:"/ˈsensəʃɪp/",t:"n",cn:"审查制度",def:"the suppression of information deemed unacceptable",ex:"Censorship of the press undermines democracy."},
+      {w:"credibility",ph:"/ˌkredɪˈbɪlɪti/",t:"n",cn:"可信度，信誉",def:"the quality of being trusted and believed in",ex:"Fake news has damaged media credibility."},
+      {w:"current affairs",ph:"/ˈkʌrənt əˈfeəz/",t:"ph",cn:"时事",def:"events that are happening now in the world",ex:"She reads newspapers to stay up to date on current affairs."},
+      {w:"editor",ph:"/ˈedɪtə/",t:"n",cn:"编辑",def:"a person who edits written material for publication",ex:"The editor reviewed the article before publishing it."},
+      {w:"exposure",ph:"/ɪkˈspəʊʒə/",t:"n",cn:"曝光；暴露",def:"the state of being exposed to contact with something",ex:"Media exposure can make or break a celebrity."},
+      {w:"fame",ph:"/feɪm/",t:"n",cn:"名声，名气",def:"the condition of being known or recognised",ex:"Fame can be both a blessing and a burden."},
+      {w:"free press",ph:"/friː pres/",t:"ph",cn:"新闻自由",def:"the right to publish news without government interference",ex:"A free press is fundamental to democracy."},
+      {w:"ideology",ph:"/ˌaɪdiˈɒlədʒi/",t:"n",cn:"意识形态",def:"a system of ideas forming the basis of a theory",ex:"The newspaper promotes a conservative ideology."},
+      {w:"influence",ph:"/ˈɪnfluəns/",t:"n",cn:"影响力",def:"the capacity to have an effect on someone",ex:"Social media has huge influence on public opinion."},
+      {w:"investigation",ph:"/ɪnˌvestɪˈɡeɪʃən/",t:"n",cn:"调查",def:"the formal examination of a matter",ex:"The newspaper conducted a two-year investigation."},
+      {w:"journalism",ph:"/ˈdʒɜːnəlɪzəm/",t:"n",cn:"新闻业，新闻报道",def:"the work of collecting and publishing news",ex:"Investigative journalism holds power to account."},
+      {w:"mass media",ph:"/mæs ˈmiːdiə/",t:"ph",cn:"大众媒体",def:"television, radio, and newspapers collectively",ex:"Mass media shapes public perception significantly."},
+      {w:"network",ph:"/ˈnetwɜːk/",t:"n",cn:"网络，传播网",def:"a group of interconnected people or things",ex:"The news network broadcasts to 50 countries."},
+      {w:"opinion",ph:"/əˈpɪnjən/",t:"n",cn:"观点，意见",def:"a view or judgement formed about something",ex:"The editorial represents the editor's personal opinion."},
+      {w:"privacy",ph:"/ˈprɪvəsi/",t:"n",cn:"隐私",def:"the state of being free from public attention",ex:"Privacy is a fundamental human right."},
+      {w:"publication",ph:"/ˌpʌblɪˈkeɪʃən/",t:"n",cn:"出版物；发表",def:"the action of publishing a book or article",ex:"The publication of the report sparked debate."},
+      {w:"source",ph:"/sɔːs/",t:"n",cn:"来源，信息源",def:"a place from which information comes",ex:"Always check the source of news stories."},
+      {w:"speculation",ph:"/ˌspekjʊˈleɪʃən/",t:"n",cn:"推测，猜测",def:"the forming of a theory without firm evidence",ex:"There was much speculation about the outcome."},
+      {w:"tabloid",ph:"/ˈtæblɔɪd/",t:"n",cn:"小报，八卦报",def:"a newspaper with a popular style focusing on sensation",ex:"Tabloids often exaggerate stories to sell copies."},
+      {w:"alternative",ph:"/ɒlˈtɜːnətɪv/",t:"adj",cn:"替代的；另类的",def:"available as another choice",ex:"Alternative media provide different perspectives."},
+      {w:"biased",ph:"/ˈbaɪəst/",t:"adj",cn:"有偏见的",def:"unfairly prejudiced for or against someone",ex:"The report was criticised for being biased."},
+      {w:"controversial",ph:"/ˌkɒntrəˈvɜːʃəl/",t:"adj",cn:"有争议的",def:"giving rise to public disagreement",ex:"The documentary was deeply controversial."},
+      {w:"factual",ph:"/ˈfæktʃuəl/",t:"adj",cn:"基于事实的",def:"concerned with what is actually true",ex:"Factual reporting is essential for democracy."},
+      {w:"informative",ph:"/ɪnˈfɔːmətɪv/",t:"adj",cn:"有教育意义的，信息量大的",def:"providing useful or interesting information",ex:"The documentary was both entertaining and informative."},
+      {w:"investigative",ph:"/ɪnˈvestɪɡətɪv/",t:"adj",cn:"调查性的",def:"engaged in investigating something",ex:"Investigative journalism revealed the corruption."},
+      {w:"mainstream",ph:"/ˈmeɪnstriːm/",t:"adj",cn:"主流的",def:"ideas or attitudes considered normal by most people",ex:"Social media is now mainstream."},
+      {w:"sensationalist",ph:"/senˈseɪʃənəlɪst/",t:"adj",cn:"哗众取宠的，夸张的",def:"presenting news in a way intended to provoke excitement",ex:"Sensationalist headlines can mislead readers."},
+      {w:"well-informed",ph:"/ˌwelɪnˈfɔːmd/",t:"adj",cn:"消息灵通的",def:"having good knowledge of a subject",ex:"Citizens should be well-informed about current events."},
+      {w:"broadcast",ph:"/ˈbrɔːdkɑːst/",t:"v",cn:"广播，播出",def:"to transmit by radio or television",ex:"The ceremony was broadcast live."},
+      {w:"censor",ph:"/ˈsensə/",t:"v",cn:"审查，删除",def:"to examine and suppress parts of material",ex:"The government censored the report."},
+      {w:"investigate",ph:"/ɪnˈvestɪɡeɪt/",t:"v",cn:"调查，研究",def:"to examine a matter carefully and systematically",ex:"Journalists investigated the minister's finances."},
+      {w:"publicise",ph:"/ˈpʌblɪsaɪz/",t:"v",cn:"宣传，公开",def:"to make widely known; to advertise",ex:"The charity publicised its campaign on social media."},
+      {w:"verify",ph:"/ˈverɪfaɪ/",t:"v",cn:"核实，证实",def:"to make sure that something is true or accurate",ex:"Always verify information before publishing it."},
+    ]
+  },
+  {
+    id: 20, title: "The Arts",
+    words: [
+      {w:"actress",ph:"/ˈæktrəs/",t:"n",cn:"女演员",def:"a woman who performs in plays or films",ex:"She won an award for her role as the lead actress."},
+      {w:"appreciation",ph:"/əˌpriːʃiˈeɪʃən/",t:"n",cn:"欣赏，鉴赏",def:"recognition and enjoyment of good qualities",ex:"An appreciation of music can enrich your life."},
+      {w:"artefact",ph:"/ˈɑːtɪfækt/",t:"n",cn:"人工制品，文物",def:"an object made or used by humans, especially in history",ex:"The museum displays ancient artefacts."},
+      {w:"audience",ph:"/ˈɔːdiəns/",t:"n",cn:"观众，听众",def:"the people watching or listening to a performance",ex:"The audience gave a standing ovation."},
+      {w:"ballerina",ph:"/ˌbæləˈriːnə/",t:"n",cn:"芭蕾舞演员",def:"a female ballet dancer",ex:"She trained to become a professional ballerina."},
+      {w:"carving",ph:"/ˈkɑːvɪŋ/",t:"n",cn:"雕刻品",def:"an object carved from stone or wood",ex:"The museum's collection includes ancient stone carvings."},
+      {w:"conception",ph:"/kənˈsepʃən/",t:"n",cn:"构想，概念",def:"the forming or devising of a plan or idea",ex:"The artist's conception was bold and original."},
+      {w:"concert",ph:"/ˈkɒnsɜːt/",t:"n",cn:"音乐会，演唱会",def:"a musical performance given in public",ex:"Thousands attended the outdoor concert."},
+      {w:"creation",ph:"/kriˈeɪʃən/",t:"n",cn:"创作，作品",def:"the action of creating something",ex:"The creation of a masterpiece takes years."},
+      {w:"emotion",ph:"/ɪˈməʊʃən/",t:"n",cn:"情感，情绪",def:"a strong feeling such as joy or sorrow",ex:"The painting evoked strong emotions."},
+      {w:"exhibition",ph:"/ˌeksɪˈbɪʃən/",t:"n",cn:"展览",def:"a public display of art or historical items",ex:"The exhibition attracted over a million visitors."},
+      {w:"expression",ph:"/ɪkˈspreʃən/",t:"n",cn:"表达，表现",def:"the process of making thoughts or feelings known",ex:"Music is a powerful form of emotional expression."},
+      {w:"festival",ph:"/ˈfestɪvəl/",t:"n",cn:"节日；艺术节",def:"an organised series of events or performances",ex:"The film festival attracts top directors."},
+      {w:"gallery",ph:"/ˈɡæləri/",t:"n",cn:"画廊，美术馆",def:"a room or building displaying works of art",ex:"She spent the afternoon at the national art gallery."},
+      {w:"imagination",ph:"/ɪˌmædʒɪˈneɪʃən/",t:"n",cn:"想象力，创造力",def:"the faculty of forming new ideas",ex:"Great art requires imagination and skill."},
+      {w:"inspiration",ph:"/ˌɪnspɪˈreɪʃən/",t:"n",cn:"灵感",def:"the process of being mentally stimulated to create",ex:"Nature was the artist's main inspiration."},
+      {w:"intimacy",ph:"/ˈɪntɪməsi/",t:"n",cn:"亲密；深度感",def:"closeness; a feeling of deep understanding",ex:"Chamber music creates a sense of intimacy."},
+      {w:"literature",ph:"/ˈlɪtrətʃə/",t:"n",cn:"文学",def:"written works, especially those considered to have artistic value",ex:"She studied English literature at university."},
+      {w:"orchestra",ph:"/ˈɔːkɪstrə/",t:"n",cn:"交响乐团",def:"a large group of musicians playing instruments together",ex:"The orchestra performed Beethoven's Ninth Symphony."},
+      {w:"painting",ph:"/ˈpeɪntɪŋ/",t:"n",cn:"绘画，油画",def:"a painted picture or the art of painting",ex:"The painting sold for millions at auction."},
+      {w:"performance",ph:"/pəˈfɔːməns/",t:"n",cn:"表演，演出",def:"an act of putting on a play or concert",ex:"The dancer gave a breathtaking performance."},
+      {w:"portrait",ph:"/ˈpɔːtrɪt/",t:"n",cn:"肖像画，画像",def:"a painting or photo of a person",ex:"The portrait captured her personality perfectly."},
+      {w:"reflection",ph:"/rɪˈflekʃən/",t:"n",cn:"思考；映射",def:"serious thought or consideration",ex:"Great art offers a reflection of society."},
+      {w:"sculptor",ph:"/ˈskʌlptə/",t:"n",cn:"雕塑家",def:"an artist who creates sculptures",ex:"The sculptor spent three years on the statue."},
+      {w:"sculpture",ph:"/ˈskʌlptʃə/",t:"n",cn:"雕塑，雕刻",def:"the art of making three-dimensional forms",ex:"The sculpture was placed in the city square."},
+      {w:"stimulus",ph:"/ˈstɪmjʊləs/",t:"n",cn:"刺激；激励",def:"a thing that arouses activity or energy",ex:"Art can be a powerful stimulus for thought."},
+      {w:"style",ph:"/staɪl/",t:"n",cn:"风格",def:"a manner of doing something; an artistic approach",ex:"Her painting style is bold and expressive."},
+      {w:"venue",ph:"/ˈvenjuː/",t:"n",cn:"场所，场馆",def:"the place where an event takes place",ex:"The concert venue held ten thousand people."},
+      {w:"abstract",ph:"/ˈæbstrækt/",t:"adj",cn:"抽象的",def:"not representing reality directly; conceptual",ex:"The museum has a fine collection of abstract art."},
+      {w:"accomplished",ph:"/əˈkʌmplɪʃt/",t:"adj",cn:"技艺精湛的",def:"highly trained or skilled",ex:"She is an accomplished pianist."},
+      {w:"classical",ph:"/ˈklæsɪkəl/",t:"adj",cn:"古典的",def:"relating to ancient Greece and Rome; traditional in style",ex:"He prefers classical music to pop."},
+      {w:"creative",ph:"/kriˈeɪtɪv/",t:"adj",cn:"有创造力的",def:"relating to or involving the use of imagination",ex:"Creativity is the heart of artistic expression."},
+      {w:"cultural",ph:"/ˈkʌltʃərəl/",t:"adj",cn:"文化的",def:"relating to the ideas and customs of a society",ex:"London has a rich cultural heritage."},
+      {w:"influential",ph:"/ˌɪnfluˈenʃəl/",t:"adj",cn:"有影响力的",def:"having great influence on others",ex:"Picasso was one of the most influential artists of the century."},
+      {w:"inspirational",ph:"/ˌɪnspɪˈreɪʃənəl/",t:"adj",cn:"给人灵感的",def:"providing or showing creative inspiration",ex:"Her story is deeply inspirational."},
+      {w:"passionate",ph:"/ˈpæʃənɪt/",t:"adj",cn:"热情的，充满激情的",def:"having or showing intense enthusiasm",ex:"She is passionate about contemporary dance."},
+      {w:"stimulating",ph:"/ˈstɪmjʊleɪtɪŋ/",t:"adj",cn:"令人兴奋的，刺激性的",def:"encouraging interest, excitement, or activity",ex:"The exhibition is stimulating and thought-provoking."},
+      {w:"vivid",ph:"/ˈvɪvɪd/",t:"adj",cn:"生动的，逼真的",def:"producing powerful feelings; very bright or clear",ex:"The painting uses vivid colours to convey emotion."},
+      {w:"create",ph:"/kriˈeɪt/",t:"v",cn:"创造，创作",def:"to bring something into existence",ex:"Artists create works that touch people's emotions."},
+      {w:"depict",ph:"/dɪˈpɪkt/",t:"v",cn:"描绘，描述",def:"to show or represent by drawing or painting",ex:"The mural depicts scenes from local history."},
+      {w:"enrich",ph:"/ɪnˈrɪtʃ/",t:"v",cn:"丰富，使充实",def:"to improve the quality or value of something",ex:"Art enriches our lives in countless ways."},
+      {w:"inspire",ph:"/ɪnˈspaɪə/",t:"v",cn:"激励，启发",def:"to fill someone with the urge to create or do something",ex:"Great teachers inspire students to love learning."},
+      {w:"perform",ph:"/pəˈfɔːm/",t:"v",cn:"表演，演出",def:"to carry out an action or present for an audience",ex:"She will perform at the national theatre next month."},
+      {w:"provoke",ph:"/prəˈvəʊk/",t:"v",cn:"激起，引发",def:"to stimulate a reaction or emotion",ex:"The artwork provokes thought about inequality."},
+      {w:"transcend",ph:"/trænsˈsend/",t:"v",cn:"超越，超出",def:"to be beyond the range or limits of something",ex:"Great music transcends cultural boundaries."},
+    ]
+  }
+];
+
+// ─────────────── STATE ───────────────
+let checked = {};
+let currentFilter = 'all';
+let currentSearch = '';
+let popupWordData = null;
+
+function loadState() {
+  try { checked = JSON.parse(localStorage.getItem('ielts_v3') || '{}'); } catch(e) { checked = {}; }
+}
+function saveState() {
+  try { localStorage.setItem('ielts_v3', JSON.stringify(checked)); } catch(e) {}
+}
+function wordKey(uid, wi) { return `${uid}_${wi}`; }
+function isChecked(uid, wi) { return !!checked[wordKey(uid, wi)]; }
+function toggleWord(uid, wi) {
+  const k = wordKey(uid, wi);
+  if (checked[k]) delete checked[k]; else checked[k] = 1;
+  saveState();
+}
+
+function countTotal() {
+  return UNITS.reduce((s, u) => s + u.words.length, 0);
+}
+function countDone() { return Object.keys(checked).length; }
+
+function getTypeLabel(t) {
+  const m = {n:'名词',adj:'形容词',v:'动词',ph:'短语',adv:'副词',id:'习语'};
+  return m[t] || t;
+}
+function getTypeCls(t) {
+  const m = {n:'type-n',adj:'type-adj',v:'type-v',ph:'type-ph',adv:'type-adv',id:'type-id'};
+  return m[t] || 'type-n';
+}
+
+// ─────────────── RENDER ───────────────
+function updateStats() {
+  const total = countTotal();
+  const done = countDone();
+  const pct = total ? Math.round(done / total * 100) : 0;
+  document.getElementById('done-count').textContent = done;
+  document.getElementById('stat-total').textContent = total;
+  document.getElementById('pct-val').textContent = pct + '%';
+  document.getElementById('mini-fill').style.width = pct + '%';
+  document.getElementById('progress-bar').style.width = pct + '%';
+  document.getElementById('total-count').textContent = total;
+
+  // update nav dots
+  UNITS.forEach(u => {
+    const dot = document.getElementById('dot-' + u.id);
+    if (!dot) return;
+    const unitChecked = u.words.filter((_, wi) => isChecked(u.id, wi)).length;
+    dot.className = 'unit-progress-dot' + (unitChecked === u.words.length ? ' done' : unitChecked > 0 ? ' partial' : '');
+  });
+}
+
+function renderNav() {
+  const list = document.getElementById('unit-nav-list');
+  list.innerHTML = UNITS.map(u => `
+    <a class="unit-nav-item" href="#unit-${u.id}" onclick="scrollToUnit(${u.id},event)">
+      <span class="unit-num">${u.id}</span>
+      <span class="unit-name">${u.title}</span>
+      <span class="unit-progress-dot" id="dot-${u.id}"></span>
+    </a>
+  `).join('');
+}
+
+function scrollToUnit(id, e) {
+  e.preventDefault();
+  const el = document.getElementById('unit-' + id);
+  if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+function matchesFilter(isCheckedWord, wordType) {
+  if (currentFilter === 'all') return true;
+  if (currentFilter === 'checked') return isCheckedWord;
+  if (currentFilter === 'unchecked') return !isCheckedWord;
+  return wordType === currentFilter;
+}
+
+function matchesSearch(word) {
+  if (!currentSearch) return true;
+  return word.w.toLowerCase().includes(currentSearch) ||
+    (word.cn && word.cn.includes(currentSearch)) ||
+    (word.def && word.def.toLowerCase().includes(currentSearch));
+}
+
+function renderWords() {
+  const root = document.getElementById('word-list-root');
+  let html = '';
+  let anyVisible = false;
+
+  UNITS.forEach(u => {
+    const visibleWords = u.words.map((w, wi) => ({w, wi, chk: isChecked(u.id, wi)}))
+      .filter(({w, chk}) => matchesFilter(chk, w.t) && matchesSearch(w));
+
+    if (!visibleWords.length) return;
+    anyVisible = true;
+
+    // group by type
+    const groups = {};
+    const typeOrder = ['n','adj','v','ph','adv','id'];
+    visibleWords.forEach(({w, wi, chk}) => {
+      const t = w.t || 'n';
+      if (!groups[t]) groups[t] = [];
+      groups[t].push({w, wi, chk});
+    });
+
+    const typeNames = {n:'名词 Nouns',adj:'形容词 Adjectives',v:'动词 Verbs',ph:'短语 Phrases & Idioms',adv:'副词 Adverbs',id:'习语 Idioms'};
+
+    html += `<section class="unit-section" id="unit-${u.id}">
+      <div class="unit-header">
+        <span class="unit-header-num">Unit ${u.id}</span>
+        <span class="unit-header-title">${u.title}</span>
+        <span class="unit-header-count">${u.words.filter((_,wi)=>isChecked(u.id,wi)).length}/${u.words.length}</span>
+      </div>`;
+
+    typeOrder.forEach(t => {
+      if (!groups[t]) return;
+      html += `<div class="category-label">${typeNames[t] || t}</div>
+        <div class="word-grid">`;
+      groups[t].forEach(({w, wi, chk}) => {
+        html += `<div class="word-card${chk ? ' checked' : ''}" onclick="openPopup(${u.id},${wi})">
+          <div class="word-card-top">
+            <div class="checkbox" onclick="checkToggle(event,${u.id},${wi})"></div>
+            <div class="word-body">
+              <div class="word-en">${w.w}</div>
+              <div class="word-phonetic">${w.ph||''}</div>
+              <span class="word-type ${getTypeCls(w.t)}">${getTypeLabel(w.t)}</span>
+            </div>
+          </div>
+        </div>`;
+      });
+      html += '</div>';
+    });
+
+    html += '</section>';
+  });
+
+  if (!anyVisible) {
+    html = '<div class="empty-msg">没有符合条件的单词 🎉</div>';
+  }
+
+  root.innerHTML = html;
+  updateStats();
+}
+
+function checkToggle(e, uid, wi) {
+  e.stopPropagation();
+  toggleWord(uid, wi);
+  renderWords();
+}
+
+// ─── POPUP ───
+function openPopup(uid, wi) {
+  const unit = UNITS.find(u => u.id === uid);
+  if (!unit) return;
+  const word = unit.words[wi];
+  if (!word) return;
+  popupWordData = {uid, wi, unit, word};
+
+  document.getElementById('pop-word').textContent = word.w;
+  document.getElementById('pop-phonetic').textContent = word.ph || '';
+  document.getElementById('pop-type').textContent = getTypeLabel(word.t);
+  document.getElementById('pop-cn').textContent = word.cn || '';
+  document.getElementById('pop-def').textContent = word.def || '';
+  document.getElementById('pop-example').innerHTML = highlightWord(word.ex || '', word.w);
+  updateMarkBtn();
+  document.getElementById('popup').classList.add('open');
+}
+
+function highlightWord(text, word) {
+  if (!word || !text) return text;
+  const re = new RegExp('(' + word.replace(/[.*+?^${}()|[\]\\]/g,'\\$&') + ')', 'gi');
+  return text.replace(re, '<em>$1</em>');
+}
+
+function updateMarkBtn() {
+  if (!popupWordData) return;
+  const {uid, wi} = popupWordData;
+  const btn = document.getElementById('btn-mark');
+  if (isChecked(uid, wi)) {
+    btn.textContent = '取消已掌握';
+    btn.classList.add('unmark');
+  } else {
+    btn.textContent = '标记为已掌握';
+    btn.classList.remove('unmark');
+  }
+}
+
+function toggleFromPopup() {
+  if (!popupWordData) return;
+  const {uid, wi} = popupWordData;
+  toggleWord(uid, wi);
+  updateMarkBtn();
+  renderWords();
+}
+
+function closePopup() {
+  document.getElementById('popup').classList.remove('open');
+  popupWordData = null;
+}
+
+function handleOverlayClick(e) {
+  if (e.target === document.getElementById('popup')) closePopup();
+}
+
+function speakWord() {
+  if (!popupWordData) return;
+  const utt = new SpeechSynthesisUtterance(popupWordData.word.w);
+  utt.lang = 'en-GB';
+  utt.rate = 0.82;
+  speechSynthesis.cancel();
+  speechSynthesis.speak(utt);
+}
+
+// ─── FILTERS ───
+document.getElementById('filter-row').addEventListener('click', e => {
+  const btn = e.target.closest('.filter-btn');
+  if (!btn) return;
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  currentFilter = btn.dataset.filter;
+  renderWords();
+});
+
+document.getElementById('search').addEventListener('input', e => {
+  currentSearch = e.target.value.trim().toLowerCase();
+  renderWords();
+});
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') closePopup();
+});
+
+function resetAll() {
+  if (confirm('确定要重置所有学习进度吗？此操作不可撤销。')) {
+    checked = {};
+    saveState();
+    renderWords();
+  }
+}
+
+// ─── INIT ───
+loadState();
+renderNav();
+renderWords();
+</script>
+</body>
+</html>
